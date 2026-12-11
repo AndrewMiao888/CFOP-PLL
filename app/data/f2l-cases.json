@@ -1,0 +1,699 @@
+[
+  {
+    "id": "f2l-1",
+    "set": "F2L",
+    "number": 1,
+    "name": "F2L 01",
+    "group": "Pair in top layer",
+    "algorithm": "R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUUUUUFFL",
+      "F": "RRU",
+      "R": "BRR",
+      "B": "BLL",
+      "L": "FFD"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-2",
+    "set": "F2L",
+    "number": 2,
+    "name": "F2L 02",
+    "group": "Pair in top layer",
+    "algorithm": "R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "FFUUUUUUR",
+      "F": "LLF",
+      "R": "DRR",
+      "B": "BRR",
+      "L": "UBB"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-3",
+    "set": "F2L",
+    "number": 3,
+    "name": "F2L 03",
+    "group": "Pair in top layer",
+    "algorithm": "F' U' F",
+    "alternatives": [],
+    "preview": {
+      "U": "RUURUUUUF",
+      "F": "FFD",
+      "R": "RBB",
+      "B": "LLU",
+      "L": "FFL"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-4",
+    "set": "F2L",
+    "number": 4,
+    "name": "F2L 04",
+    "group": "Pair in top layer",
+    "algorithm": "F' U F",
+    "alternatives": [],
+    "preview": {
+      "U": "UURUURUUB",
+      "F": "FFL",
+      "R": "UFF",
+      "B": "DRR",
+      "L": "BBL"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-5",
+    "set": "F2L",
+    "number": 5,
+    "name": "F2L 05",
+    "group": "White on top",
+    "algorithm": "F' U' F R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "DUFFUFUUU",
+      "F": "LLL",
+      "R": "FRR",
+      "B": "UBR",
+      "L": "FUB"
+    },
+    "description": "White on top. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-6",
+    "set": "F2L",
+    "number": 6,
+    "name": "F2L 06",
+    "group": "Corner in slot",
+    "algorithm": "F' U F R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUFFUFUUR",
+      "F": "LLU",
+      "R": "FUU",
+      "B": "LRR",
+      "L": "BRB"
+    },
+    "description": "Corner in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-7",
+    "set": "F2L",
+    "number": 7,
+    "name": "F2L 07",
+    "group": "Edge in slot",
+    "algorithm": "F' U2 F R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "FFDUUUUUR",
+      "F": "LLB",
+      "R": "UBR",
+      "B": "FUU",
+      "L": "LRB"
+    },
+    "description": "Edge in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-8",
+    "set": "F2L",
+    "number": 8,
+    "name": "F2L 08",
+    "group": "Corner in slot",
+    "algorithm": "F' U2 F R U2 R'",
+    "alternatives": [],
+    "preview": {
+      "U": "LLLUUFFUR",
+      "F": "UBB",
+      "R": "URF",
+      "B": "UUU",
+      "L": "BRR"
+    },
+    "description": "Corner in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-9",
+    "set": "F2L",
+    "number": 9,
+    "name": "F2L 09",
+    "group": "Corner in slot",
+    "algorithm": "R U' R' F' U' F",
+    "alternatives": [],
+    "preview": {
+      "U": "URUUUURRF",
+      "F": "UUR",
+      "R": "UBB",
+      "B": "LFL",
+      "L": "FFB"
+    },
+    "description": "Corner in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-10",
+    "set": "F2L",
+    "number": 10,
+    "name": "F2L 10",
+    "group": "White on top",
+    "algorithm": "R U R' F' U' F",
+    "alternatives": [],
+    "preview": {
+      "U": "DRUUUURRU",
+      "F": "FFR",
+      "R": "BBB",
+      "B": "LUR",
+      "L": "FLU"
+    },
+    "description": "White on top. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-11",
+    "set": "F2L",
+    "number": 11,
+    "name": "F2L 11",
+    "group": "Corner in slot",
+    "algorithm": "R U2 R' F' U2 F",
+    "alternatives": [],
+    "preview": {
+      "U": "BURBUUBRF",
+      "F": "RFU",
+      "R": "LLU",
+      "B": "FFL",
+      "L": "UUU"
+    },
+    "description": "Corner in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-12",
+    "set": "F2L",
+    "number": 12,
+    "name": "F2L 12",
+    "group": "White on top",
+    "algorithm": "R U2 R' U R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "FULUUFDUF",
+      "F": "FRU",
+      "R": "LRU",
+      "B": "BFR",
+      "L": "UBR"
+    },
+    "description": "White on top. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-13",
+    "set": "F2L",
+    "number": 13,
+    "name": "F2L 13",
+    "group": "Edge in slot",
+    "algorithm": "F' U' F U R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "RUUBUUUUF",
+      "F": "FFR",
+      "R": "URR",
+      "B": "BLF",
+      "L": "DUL"
+    },
+    "description": "Edge in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-14",
+    "set": "F2L",
+    "number": 14,
+    "name": "F2L 14",
+    "group": "Corner in slot",
+    "algorithm": "F' U F U R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "LFUUUBUUR",
+      "F": "FFB",
+      "R": "UUF",
+      "B": "RRU",
+      "L": "BRL"
+    },
+    "description": "Corner in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-15",
+    "set": "F2L",
+    "number": 15,
+    "name": "F2L 15",
+    "group": "Edge in slot",
+    "algorithm": "R U' R' U2 R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUFUUUFUB",
+      "F": "UBL",
+      "R": "UFD",
+      "B": "RRR",
+      "L": "BLR"
+    },
+    "description": "Edge in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-16",
+    "set": "F2L",
+    "number": 16,
+    "name": "F2L 16",
+    "group": "Pair in top layer",
+    "algorithm": "R U R' U2 R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "LUFFUULUU",
+      "F": "BRF",
+      "R": "RFD",
+      "B": "RBF",
+      "L": "URU"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-17",
+    "set": "F2L",
+    "number": 17,
+    "name": "F2L 17",
+    "group": "Pair in top layer",
+    "algorithm": "R U2 R' U2 R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "FUFUUULFB",
+      "F": "URU",
+      "R": "RFD",
+      "B": "RLR",
+      "L": "UBF"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-18",
+    "set": "F2L",
+    "number": 18,
+    "name": "F2L 18",
+    "group": "Pair in top layer",
+    "algorithm": "R U' R' U' R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "RUFUUFUUL",
+      "F": "FFU",
+      "R": "BRR",
+      "B": "ULF",
+      "L": "DRL"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-19",
+    "set": "F2L",
+    "number": 19,
+    "name": "F2L 19",
+    "group": "White on top",
+    "algorithm": "R U2 R' U' R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUFUUFRUD",
+      "F": "UBR",
+      "R": "FRR",
+      "B": "URL",
+      "L": "FFB"
+    },
+    "description": "White on top. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-20",
+    "set": "F2L",
+    "number": 20,
+    "name": "F2L 20",
+    "group": "Pair in top layer",
+    "algorithm": "F' U2 F U' R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "FFBFUURUR",
+      "F": "DRU",
+      "R": "FLU",
+      "B": "RUU",
+      "L": "LRF"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-21",
+    "set": "F2L",
+    "number": 21,
+    "name": "F2L 21",
+    "group": "Pair in top layer",
+    "algorithm": "R U' R' U R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "FFRUUUUUB",
+      "F": "FFU",
+      "R": "RLF",
+      "B": "DRR",
+      "L": "UBL"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-22",
+    "set": "F2L",
+    "number": 22,
+    "name": "F2L 22",
+    "group": "Edge in slot",
+    "algorithm": "R U2 R' U R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UURUUUBUU",
+      "F": "URF",
+      "R": "RLF",
+      "B": "DBL",
+      "L": "FFL"
+    },
+    "description": "Edge in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-23",
+    "set": "F2L",
+    "number": 23,
+    "name": "F2L 23",
+    "group": "Pair in top layer",
+    "algorithm": "F' U F U2 R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUFUUFUFF",
+      "F": "BRD",
+      "R": "RUU",
+      "B": "LBB",
+      "L": "LLR"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-24",
+    "set": "F2L",
+    "number": 24,
+    "name": "F2L 24",
+    "group": "White on top",
+    "algorithm": "R U R' F' U F R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UBFUUFUFD",
+      "F": "BRR",
+      "R": "FUU",
+      "B": "LUF",
+      "L": "RRR"
+    },
+    "description": "White on top. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-25",
+    "set": "F2L",
+    "number": 25,
+    "name": "F2L 25",
+    "group": "White on top",
+    "algorithm": "R U' R' F' U2 F R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUDUUURRL",
+      "F": "FFF",
+      "R": "UBR",
+      "B": "FRB",
+      "L": "LLU"
+    },
+    "description": "White on top. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-26",
+    "set": "F2L",
+    "number": 26,
+    "name": "F2L 26",
+    "group": "White on top",
+    "algorithm": "R U R' F' U2 F R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "BRDFUUFUF",
+      "F": "LRR",
+      "R": "UBR",
+      "B": "FFU",
+      "L": "RUU"
+    },
+    "description": "White on top. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-27",
+    "set": "F2L",
+    "number": 27,
+    "name": "F2L 27",
+    "group": "Edge in slot",
+    "algorithm": "R U' R' U' F' U' F",
+    "alternatives": [],
+    "preview": {
+      "U": "FURUUURRF",
+      "F": "UUU",
+      "R": "LLU",
+      "B": "FFD",
+      "L": "RBB"
+    },
+    "description": "Edge in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-28",
+    "set": "F2L",
+    "number": 28,
+    "name": "F2L 28",
+    "group": "Corner in slot",
+    "algorithm": "R U R' U' F' U' F",
+    "alternatives": [],
+    "preview": {
+      "U": "BRRRUUUUU",
+      "F": "FFR",
+      "R": "BLU",
+      "B": "FUL",
+      "L": "UFL"
+    },
+    "description": "Corner in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-29",
+    "set": "F2L",
+    "number": 29,
+    "name": "F2L 29",
+    "group": "Pair in top layer",
+    "algorithm": "F' U' F U' F' U' F",
+    "alternatives": [],
+    "preview": {
+      "U": "LUUUURFUR",
+      "F": "RBB",
+      "R": "UFL",
+      "B": "FFU",
+      "L": "BRD"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-30",
+    "set": "F2L",
+    "number": 30,
+    "name": "F2L 30",
+    "group": "Pair in top layer",
+    "algorithm": "F' U F U' F' U' F",
+    "alternatives": [],
+    "preview": {
+      "U": "RUURUUFUL",
+      "F": "RBF",
+      "R": "URR",
+      "B": "BLU",
+      "L": "FFD"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-31",
+    "set": "F2L",
+    "number": 31,
+    "name": "F2L 31",
+    "group": "Pair in top layer",
+    "algorithm": "R U2 R' U F' U' F",
+    "alternatives": [],
+    "preview": {
+      "U": "RRFRUULUF",
+      "F": "UBR",
+      "R": "UFD",
+      "B": "RFB",
+      "L": "UUF"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-32",
+    "set": "F2L",
+    "number": 32,
+    "name": "F2L 32",
+    "group": "White on top",
+    "algorithm": "F' U2 F U F' U' F",
+    "alternatives": [],
+    "preview": {
+      "U": "UUFUUURRD",
+      "F": "FFR",
+      "R": "FLU",
+      "B": "LRR",
+      "L": "BFU"
+    },
+    "description": "White on top. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-33",
+    "set": "F2L",
+    "number": 33,
+    "name": "F2L 33",
+    "group": "Pair in top layer",
+    "algorithm": "R U' R' U2 F' U' F",
+    "alternatives": [],
+    "preview": {
+      "U": "UUUUURRRR",
+      "F": "UUF",
+      "R": "DFL",
+      "B": "FBB",
+      "L": "LLB"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-34",
+    "set": "F2L",
+    "number": 34,
+    "name": "F2L 34",
+    "group": "Pair in top layer",
+    "algorithm": "F' U' F U2 F' U F",
+    "alternatives": [],
+    "preview": {
+      "U": "BRBUUURUU",
+      "F": "DRF",
+      "R": "RFL",
+      "B": "UFU",
+      "L": "RLF"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-35",
+    "set": "F2L",
+    "number": 35,
+    "name": "F2L 35",
+    "group": "Pair in top layer",
+    "algorithm": "F' U2 F U2 F' U F",
+    "alternatives": [],
+    "preview": {
+      "U": "RUBUURRUL",
+      "F": "DRF",
+      "R": "UFU",
+      "B": "RLU",
+      "L": "FBF"
+    },
+    "description": "Pair in top layer. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-36",
+    "set": "F2L",
+    "number": 36,
+    "name": "F2L 36",
+    "group": "Edge in slot",
+    "algorithm": "R U2 R' F' U2 F U' R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "BUBBUUUFD",
+      "F": "RUR",
+      "R": "FLU",
+      "B": "RRL",
+      "L": "UUF"
+    },
+    "description": "Edge in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-37",
+    "set": "F2L",
+    "number": 37,
+    "name": "F2L 37",
+    "group": "Both in slot",
+    "algorithm": "F' U F R U' R' U2 R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUFUULUUR",
+      "F": "FFB",
+      "R": "UUR",
+      "B": "UBB",
+      "L": "LRL"
+    },
+    "description": "Both in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-38",
+    "set": "F2L",
+    "number": 38,
+    "name": "F2L 38",
+    "group": "Both in slot",
+    "algorithm": "R U' R' F' U F U2 F' U' F",
+    "alternatives": [],
+    "preview": {
+      "U": "UUUUUURBF",
+      "F": "FUU",
+      "R": "LRR",
+      "B": "BFB",
+      "L": "LLU"
+    },
+    "description": "Both in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-39",
+    "set": "F2L",
+    "number": 39,
+    "name": "F2L 39",
+    "group": "Both in slot",
+    "algorithm": "R U' R' U R U2 R' U R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "FUFUUUUUB",
+      "F": "BLL",
+      "R": "URU",
+      "B": "LFR",
+      "L": "UBR"
+    },
+    "description": "Both in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-40",
+    "set": "F2L",
+    "number": 40,
+    "name": "F2L 40",
+    "group": "Both in slot",
+    "algorithm": "R U' R' U' R U R' U2 R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UULUUUUUB",
+      "F": "BLL",
+      "R": "UBF",
+      "B": "URF",
+      "L": "RFR"
+    },
+    "description": "Both in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  },
+  {
+    "id": "f2l-41",
+    "set": "F2L",
+    "number": 41,
+    "name": "F2L 41",
+    "group": "Both in slot",
+    "algorithm": "F' U F U' R U2 R' U2 R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "FUBUURBUF",
+      "F": "RFU",
+      "R": "LUL",
+      "B": "ULR",
+      "L": "UBU"
+    },
+    "description": "Both in slot. Solve the white–green–orange corner and green–orange edge into the front-right slot. Keep white on D and green on F. Cubeflow numbers its 41 cases in increasing trigger depth; other guides may use a different order."
+  }
+]

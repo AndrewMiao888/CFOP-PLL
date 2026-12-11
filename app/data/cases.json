@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "oll-1",
+    "set": "OLL",
+    "number": 1,
+    "name": "OLL 1",
+    "group": "Dot cases",
+    "algorithm": "R U2 R2 F R F' U2 R' F R F'",
+    "alternatives": [],
+    "preview": {
+      "U": "BLFBUFRRR",
+      "F": "FUB",
+      "R": "UUU",
+      "B": "LUL",
+      "L": "UUU"
+    }
+  },
+  {
+    "id": "oll-2",
+    "set": "OLL",
+    "number": 2,
+    "name": "OLL 2",
+    "group": "Dot cases",
+    "algorithm": "L F L' U2 R U2 R' U2 L F' L'",
+    "alternatives": [],
+    "preview": {
+      "U": "RLLBUFBRB",
+      "F": "RUL",
+      "R": "UUF",
+      "B": "UUU",
+      "L": "FUU"
+    }
+  },
+  {
+    "id": "oll-3",
+    "set": "OLL",
+    "number": 3,
+    "name": "OLL 3",
+    "group": "Dot cases",
+    "algorithm": "r' R2 U R' U r U2 r' U M'",
+    "alternatives": [],
+    "preview": {
+      "U": "FRLBUFULB",
+      "F": "RUU",
+      "R": "RUU",
+      "B": "BUU",
+      "L": "LUF"
+    }
+  },
+  {
+    "id": "oll-4",
+    "set": "OLL",
+    "number": 4,
+    "name": "OLL 4",
+    "group": "Dot cases",
+    "algorithm": "l L2 U' L U' l' U2 l U' M'",
+    "alternatives": [],
+    "preview": {
+      "U": "RLFFUBBRU",
+      "F": "UUL",
+      "R": "FUR",
+      "B": "UUB",
+      "L": "UUL"
+    }
+  },
+  {
+    "id": "oll-5",
+    "set": "OLL",
+    "number": 5,
+    "name": "OLL 5",
+    "group": "L-shape cases",
+    "algorithm": "l' U2 L U L' U l",
+    "alternatives": [],
+    "preview": {
+      "U": "UUFUUFBLL",
+      "F": "RUU",
+      "R": "BUU",
+      "B": "LBF",
+      "L": "RRU"
+    }
+  },
+  {
+    "id": "oll-6",
+    "set": "OLL",
+    "number": 6,
+    "name": "OLL 6",
+    "group": "L-shape cases",
+    "algorithm": "r U2 R' U' R U' r'",
+    "alternatives": [],
+    "preview": {
+      "U": "FUUFUURRB",
+      "F": "UUL",
+      "R": "ULL",
+      "B": "FBR",
+      "L": "UUB"
+    }
+  },
+  {
+    "id": "oll-7",
+    "set": "OLL",
+    "number": 7,
+    "name": "OLL 7",
+    "group": "L-shape cases",
+    "algorithm": "r U R' U R U2 r'",
+    "alternatives": [],
+    "preview": {
+      "U": "RUFUUFULL",
+      "F": "BUU",
+      "R": "BUU",
+      "B": "LBU",
+      "L": "FRR"
+    }
+  },
+  {
+    "id": "oll-8",
+    "set": "OLL",
+    "number": 8,
+    "name": "OLL 8",
+    "group": "L-shape cases",
+    "algorithm": "l' U' L U' L' U2 l",
+    "alternatives": [],
+    "preview": {
+      "U": "FULFUURRU",
+      "F": "UUB",
+      "R": "LLF",
+      "B": "UBR",
+      "L": "UUB"
+    }
+  },
+  {
+    "id": "oll-9",
+    "set": "OLL",
+    "number": 9,
+    "name": "OLL 9",
+    "group": "L-shape cases",
+    "algorithm": "R U R' U' R' F R2 U R' U' F'",
+    "alternatives": [],
+    "preview": {
+      "U": "FURUUFBBU",
+      "F": "UUL",
+      "R": "FUB",
+      "B": "URR",
+      "L": "ULL"
+    }
+  },
+  {
+    "id": "oll-10",
+    "set": "OLL",
+    "number": 10,
+    "name": "OLL 10",
+    "group": "L-shape cases",
+    "algorithm": "r R2 U2 R U R' U R U R r'",
+    "alternatives": [],
+    "preview": {
+      "U": "FULUUFRRU",
+      "F": "FUR",
+      "R": "BUU",
+      "B": "BBU",
+      "L": "LLU"
+    }
+  },
+  {
+    "id": "oll-11",
+    "set": "OLL",
+    "number": 11,
+    "name": "OLL 11",
+    "group": "L-shape cases",
+    "algorithm": "S' U2 R U R' U R U2 R' S",
+    "alternatives": [],
+    "preview": {
+      "U": "LUUUUBFRR",
+      "F": "LUU",
+      "R": "FUR",
+      "B": "BFU",
+      "L": "BLU"
+    }
+  },
+  {
+    "id": "oll-12",
+    "set": "OLL",
+    "number": 12,
+    "name": "OLL 12",
+    "group": "L-shape cases",
+    "algorithm": "M' R' U' R U' R' U2 R U' R r'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUFFUUBLL",
+      "F": "UUF",
+      "R": "URR",
+      "B": "UBR",
+      "L": "BUL"
+    }
+  },
+  {
+    "id": "oll-13",
+    "set": "OLL",
+    "number": 13,
+    "name": "OLL 13",
+    "group": "Line cases",
+    "algorithm": "F U R U' R2 F' R U R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "FFBUUUURL",
+      "F": "RUU",
+      "R": "BBU",
+      "B": "RUU",
+      "L": "LLF"
+    }
+  },
+  {
+    "id": "oll-14",
+    "set": "OLL",
+    "number": 14,
+    "name": "OLL 14",
+    "group": "Line cases",
+    "algorithm": "R' F R U R' F' R F U' F'",
+    "alternatives": [],
+    "preview": {
+      "U": "RFLUUUBRU",
+      "F": "UUF",
+      "R": "RBF",
+      "B": "UUB",
+      "L": "ULL"
+    }
+  },
+  {
+    "id": "oll-15",
+    "set": "OLL",
+    "number": 15,
+    "name": "OLL 15",
+    "group": "Line cases",
+    "algorithm": "l' U' l L' U' L U l' U l",
+    "alternatives": [],
+    "preview": {
+      "U": "UFFUUUBLL",
+      "F": "RUU",
+      "R": "BRU",
+      "B": "LUF",
+      "L": "RBU"
+    }
+  },
+  {
+    "id": "oll-16",
+    "set": "OLL",
+    "number": 16,
+    "name": "OLL 16",
+    "group": "Line cases",
+    "algorithm": "r U r' R U R' U' r U' r'",
+    "alternatives": [],
+    "preview": {
+      "U": "FFUUUURRB",
+      "F": "UUL",
+      "R": "UBL",
+      "B": "FUR",
+      "L": "ULB"
+    }
+  },
+  {
+    "id": "oll-17",
+    "set": "OLL",
+    "number": 17,
+    "name": "OLL 17",
+    "group": "Dot cases",
+    "algorithm": "F R' F' R2 r' U R U' R' U' M'",
+    "alternatives": [],
+    "preview": {
+      "U": "URRBUFLLU",
+      "F": "UUR",
+      "R": "BUU",
+      "B": "FUB",
+      "L": "LUF"
+    }
+  },
+  {
+    "id": "oll-18",
+    "set": "OLL",
+    "number": 18,
+    "name": "OLL 18",
+    "group": "Dot cases",
+    "algorithm": "r U R' U R U2 r2 U' R U' R' U2 r",
+    "alternatives": [],
+    "preview": {
+      "U": "ULUBUFLRR",
+      "F": "UUU",
+      "R": "FUR",
+      "B": "BUB",
+      "L": "LUF"
+    }
+  },
+  {
+    "id": "oll-19",
+    "set": "OLL",
+    "number": 19,
+    "name": "OLL 19",
+    "group": "Dot cases",
+    "algorithm": "r' R U R U R' U' M' R' F R F'",
+    "alternatives": [],
+    "preview": {
+      "U": "ULUFUBFRR",
+      "F": "LUB",
+      "R": "UUF",
+      "B": "RUB",
+      "L": "LUU"
+    }
+  },
+  {
+    "id": "oll-20",
+    "set": "OLL",
+    "number": 20,
+    "name": "OLL 20",
+    "group": "Dot cases",
+    "algorithm": "r U R' U' M2 U R U' R' U' M'",
+    "alternatives": [],
+    "preview": {
+      "U": "URUBUFULU",
+      "F": "RUR",
+      "R": "BUB",
+      "B": "LUL",
+      "L": "FUF"
+    }
+  },
+  {
+    "id": "oll-21",
+    "set": "OLL",
+    "number": 21,
+    "name": "OLL 21",
+    "group": "Cross cases",
+    "algorithm": "R U R' U R U' R' U R U2 R'",
+    "alternatives": [
+      "R U2 R' U' R U R' U' R U' R'",
+      "F R U R' U' R U R' U' R U R' U' F'"
+    ],
+    "preview": {
+      "U": "BUBUUUFUF",
+      "F": "LFR",
+      "R": "ULU",
+      "B": "RRL",
+      "L": "UBU"
+    }
+  },
+  {
+    "id": "oll-22",
+    "set": "OLL",
+    "number": 22,
+    "name": "OLL 22",
+    "group": "Cross cases",
+    "algorithm": "R U2 R2 U' R2 U' R2 U2 R",
+    "alternatives": [
+      "R' U2 R2 U R2 U R2 U2 R'"
+    ],
+    "preview": {
+      "U": "FULUUUBUL",
+      "F": "RBU",
+      "R": "BRF",
+      "B": "ULR",
+      "L": "UFU"
+    }
+  },
+  {
+    "id": "oll-23",
+    "set": "OLL",
+    "number": 23,
+    "name": "OLL 23",
+    "group": "Cross cases",
+    "algorithm": "R2 D R' U2 R D' R' U2 R'",
+    "alternatives": [
+      "R2 D' R U2 R' D R U2 R"
+    ],
+    "preview": {
+      "U": "UUUUUURUF",
+      "F": "UFU",
+      "R": "LRF",
+      "B": "RBB",
+      "L": "LLB"
+    }
+  },
+  {
+    "id": "oll-24",
+    "set": "OLL",
+    "number": 24,
+    "name": "OLL 24",
+    "group": "Cross cases",
+    "algorithm": "r U R' U' r' F R F'",
+    "alternatives": [],
+    "preview": {
+      "U": "FUUUUURUU",
+      "F": "UFF",
+      "R": "RRB",
+      "B": "LBU",
+      "L": "LLB"
+    }
+  },
+  {
+    "id": "oll-25",
+    "set": "OLL",
+    "number": 25,
+    "name": "OLL 25",
+    "group": "Cross cases",
+    "algorithm": "F R' F' r U R U' r'",
+    "alternatives": [
+      "F' r U R' U' r' F R"
+    ],
+    "preview": {
+      "U": "UUFUUUBUU",
+      "F": "UFF",
+      "R": "RRU",
+      "B": "LBR",
+      "L": "BLL"
+    }
+  },
+  {
+    "id": "oll-26",
+    "set": "OLL",
+    "number": 26,
+    "name": "OLL 26",
+    "group": "Cross cases",
+    "algorithm": "R U2 R' U' R U' R'",
+    "alternatives": [
+      "y' R' U' R U' R' U2 R",
+      "L' U' L U' L' U2 L"
+    ],
+    "preview": {
+      "U": "FUUUUURUB",
+      "F": "UFL",
+      "R": "ULL",
+      "B": "FRR",
+      "L": "UBB"
+    }
+  },
+  {
+    "id": "oll-27",
+    "set": "OLL",
+    "number": 27,
+    "name": "OLL 27",
+    "group": "Cross cases",
+    "algorithm": "R U R' U R U2 R'",
+    "alternatives": [
+      "y L U L' U L U2 L'"
+    ],
+    "preview": {
+      "U": "RUFUUUUUL",
+      "F": "BFU",
+      "R": "BBU",
+      "B": "LLU",
+      "L": "FRR"
+    }
+  },
+  {
+    "id": "oll-28",
+    "set": "OLL",
+    "number": 28,
+    "name": "OLL 28",
+    "group": "L-shape cases",
+    "algorithm": "r U R' U' r' R U R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUUUUFUBU",
+      "F": "FUF",
+      "R": "RUR",
+      "B": "BRB",
+      "L": "LLL"
+    }
+  },
+  {
+    "id": "oll-29",
+    "set": "OLL",
+    "number": 29,
+    "name": "OLL 29",
+    "group": "L-shape cases",
+    "algorithm": "M U R U R' U' R' F R F' M'",
+    "alternatives": [],
+    "preview": {
+      "U": "ULUUURFUR",
+      "F": "LFB",
+      "R": "UUF",
+      "B": "RUB",
+      "L": "LBU"
+    }
+  },
+  {
+    "id": "oll-30",
+    "set": "OLL",
+    "number": 30,
+    "name": "OLL 30",
+    "group": "L-shape cases",
+    "algorithm": "M U' L' U' L U L F' L' F M'",
+    "alternatives": [],
+    "preview": {
+      "U": "URULUULUF",
+      "F": "BFR",
+      "R": "UBR",
+      "B": "BUL",
+      "L": "FUU"
+    }
+  },
+  {
+    "id": "oll-31",
+    "set": "OLL",
+    "number": 31,
+    "name": "OLL 31",
+    "group": "L-shape cases",
+    "algorithm": "R' U' F U R U' R' F' R",
+    "alternatives": [],
+    "preview": {
+      "U": "BUUBUULFU",
+      "F": "UUF",
+      "R": "RRB",
+      "B": "LLU",
+      "L": "RUF"
+    }
+  },
+  {
+    "id": "oll-32",
+    "set": "OLL",
+    "number": 32,
+    "name": "OLL 32",
+    "group": "L-shape cases",
+    "algorithm": "L U F' U' L' U L F L'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUBUUBUFR",
+      "F": "FUU",
+      "R": "FUL",
+      "B": "URR",
+      "L": "BLL"
+    }
+  },
+  {
+    "id": "oll-33",
+    "set": "OLL",
+    "number": 33,
+    "name": "OLL 33",
+    "group": "Line cases",
+    "algorithm": "R U R' U' R' F R F'",
+    "alternatives": [],
+    "preview": {
+      "U": "FFUUUURRU",
+      "F": "UUF",
+      "R": "RBB",
+      "B": "LUU",
+      "L": "LLB"
+    }
+  },
+  {
+    "id": "oll-34",
+    "set": "OLL",
+    "number": 34,
+    "name": "OLL 34",
+    "group": "Line cases",
+    "algorithm": "f R f' U' r' U' R U M'",
+    "alternatives": [],
+    "preview": {
+      "U": "RUURUBBUU",
+      "F": "UFL",
+      "R": "FUR",
+      "B": "BLU",
+      "L": "FUL"
+    }
+  },
+  {
+    "id": "oll-35",
+    "set": "OLL",
+    "number": 35,
+    "name": "OLL 35",
+    "group": "L-shape cases",
+    "algorithm": "R U2 R2 F R F' R U2 R'",
+    "alternatives": [],
+    "preview": {
+      "U": "URRBUUBUU",
+      "F": "UFR",
+      "R": "BLU",
+      "B": "FUL",
+      "L": "FUL"
+    }
+  },
+  {
+    "id": "oll-36",
+    "set": "OLL",
+    "number": 36,
+    "name": "OLL 36",
+    "group": "L-shape cases",
+    "algorithm": "L' U' L U' L' U L U L F' L' F",
+    "alternatives": [],
+    "preview": {
+      "U": "UULFUURLU",
+      "F": "FUR",
+      "R": "BBF",
+      "B": "URB",
+      "L": "LUU"
+    }
+  },
+  {
+    "id": "oll-37",
+    "set": "OLL",
+    "number": 37,
+    "name": "OLL 37",
+    "group": "L-shape cases",
+    "algorithm": "F R' F' R U R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUFUUFBBU",
+      "F": "UUF",
+      "R": "RUU",
+      "B": "LRR",
+      "L": "BLL"
+    }
+  },
+  {
+    "id": "oll-38",
+    "set": "OLL",
+    "number": 38,
+    "name": "OLL 38",
+    "group": "L-shape cases",
+    "algorithm": "R U R' U R U' R' U' R' F R F'",
+    "alternatives": [],
+    "preview": {
+      "U": "RUUUUFURL",
+      "F": "LUF",
+      "R": "UUR",
+      "B": "BLU",
+      "L": "FBB"
+    }
+  },
+  {
+    "id": "oll-39",
+    "set": "OLL",
+    "number": 39,
+    "name": "OLL 39",
+    "group": "Line cases",
+    "algorithm": "f' L F L' U' L' U L S",
+    "alternatives": [],
+    "preview": {
+      "U": "FRUUUUUBB",
+      "F": "FUU",
+      "R": "RFB",
+      "B": "LUR",
+      "L": "ULL"
+    }
+  },
+  {
+    "id": "oll-40",
+    "set": "OLL",
+    "number": 40,
+    "name": "OLL 40",
+    "group": "Line cases",
+    "algorithm": "f R' F' R U R U' R' S'",
+    "alternatives": [],
+    "preview": {
+      "U": "ULFUUUBBU",
+      "F": "UUF",
+      "R": "RRU",
+      "B": "LUR",
+      "L": "BFL"
+    }
+  },
+  {
+    "id": "oll-41",
+    "set": "OLL",
+    "number": 41,
+    "name": "OLL 41",
+    "group": "L-shape cases",
+    "algorithm": "R U R' U R U2 R' F R U R' U' F'",
+    "alternatives": [],
+    "preview": {
+      "U": "FUFUUFURU",
+      "F": "LUR",
+      "R": "BUR",
+      "B": "ULU",
+      "L": "LBB"
+    }
+  },
+  {
+    "id": "oll-42",
+    "set": "OLL",
+    "number": 42,
+    "name": "OLL 42",
+    "group": "L-shape cases",
+    "algorithm": "R' F R F' R' F R F' R U R' U' R U R'",
+    "alternatives": [],
+    "preview": {
+      "U": "RUUUULLRU",
+      "F": "BUL",
+      "R": "FUF",
+      "B": "RFB",
+      "L": "UBU"
+    }
+  },
+  {
+    "id": "oll-43",
+    "set": "OLL",
+    "number": 43,
+    "name": "OLL 43",
+    "group": "L-shape cases",
+    "algorithm": "R' U' F' U F R",
+    "alternatives": [
+      "f' L' U' L U f"
+    ],
+    "preview": {
+      "U": "UUUUULBRB",
+      "F": "UUU",
+      "R": "RUF",
+      "B": "RBL",
+      "L": "FFL"
+    }
+  },
+  {
+    "id": "oll-44",
+    "set": "OLL",
+    "number": 44,
+    "name": "OLL 44",
+    "group": "L-shape cases",
+    "algorithm": "F U R U' R' F'",
+    "alternatives": [
+      "f R U R' U' f'"
+    ],
+    "preview": {
+      "U": "UULUUFUBL",
+      "F": "RUF",
+      "R": "UUU",
+      "B": "BRR",
+      "L": "BLF"
+    }
+  },
+  {
+    "id": "oll-45",
+    "set": "OLL",
+    "number": 45,
+    "name": "OLL 45",
+    "group": "Line cases",
+    "algorithm": "F R U R' U' F'",
+    "alternatives": [],
+    "preview": {
+      "U": "RFUUUURRU",
+      "F": "FUL",
+      "R": "FBB",
+      "B": "LUB",
+      "L": "ULU"
+    }
+  },
+  {
+    "id": "oll-46",
+    "set": "OLL",
+    "number": 46,
+    "name": "OLL 46",
+    "group": "Line cases",
+    "algorithm": "R' U' R' F R F' U R",
+    "alternatives": [],
+    "preview": {
+      "U": "UULFULUUL",
+      "F": "RRF",
+      "R": "UUU",
+      "B": "BBR",
+      "L": "BUF"
+    }
+  },
+  {
+    "id": "oll-47",
+    "set": "OLL",
+    "number": 47,
+    "name": "OLL 47",
+    "group": "L-shape cases",
+    "algorithm": "F R' F' R U2 R U' R' U R U2 R'",
+    "alternatives": [],
+    "preview": {
+      "U": "BULUUFLRF",
+      "F": "BUR",
+      "R": "UUF",
+      "B": "ULU",
+      "L": "RBU"
+    }
+  },
+  {
+    "id": "oll-48",
+    "set": "OLL",
+    "number": 48,
+    "name": "OLL 48",
+    "group": "L-shape cases",
+    "algorithm": "F R U R' U' R U R' U' F'",
+    "alternatives": [],
+    "preview": {
+      "U": "BURUUFFBR",
+      "F": "LUU",
+      "R": "FUB",
+      "B": "URL",
+      "L": "ULU"
+    }
+  },
+  {
+    "id": "oll-49",
+    "set": "OLL",
+    "number": 49,
+    "name": "OLL 49",
+    "group": "L-shape cases",
+    "algorithm": "r U' r2 U r2 U r2 U' r",
+    "alternatives": [],
+    "preview": {
+      "U": "FULBUUBLL",
+      "F": "RUU",
+      "R": "BRF",
+      "B": "UFR",
+      "L": "UUU"
+    }
+  },
+  {
+    "id": "oll-50",
+    "set": "OLL",
+    "number": 50,
+    "name": "OLL 50",
+    "group": "L-shape cases",
+    "algorithm": "l' U l2 U' l2 U' l2 U l'",
+    "alternatives": [],
+    "preview": {
+      "U": "RUFUUBRRB",
+      "F": "UUL",
+      "R": "UUU",
+      "B": "LFU",
+      "L": "FLB"
+    }
+  },
+  {
+    "id": "oll-51",
+    "set": "OLL",
+    "number": 51,
+    "name": "OLL 51",
+    "group": "Line cases",
+    "algorithm": "F U R U' R' U R U' R' F'",
+    "alternatives": [],
+    "preview": {
+      "U": "LFBUUULRF",
+      "F": "UUR",
+      "R": "UBU",
+      "B": "RUU",
+      "L": "BLF"
+    }
+  },
+  {
+    "id": "oll-52",
+    "set": "OLL",
+    "number": 52,
+    "name": "OLL 52",
+    "group": "Line cases",
+    "algorithm": "R' F' U' F U' R U R' U R",
+    "alternatives": [],
+    "preview": {
+      "U": "RUBLURRUF",
+      "F": "FFU",
+      "R": "LUL",
+      "B": "UBB",
+      "L": "UUU"
+    }
+  },
+  {
+    "id": "oll-53",
+    "set": "OLL",
+    "number": 53,
+    "name": "OLL 53",
+    "group": "L-shape cases",
+    "algorithm": "l' U' L U' L' U L U' L' U2 l",
+    "alternatives": [],
+    "preview": {
+      "U": "BUBUUFFLF",
+      "F": "LUR",
+      "R": "UUU",
+      "B": "RBL",
+      "L": "URU"
+    }
+  },
+  {
+    "id": "oll-54",
+    "set": "OLL",
+    "number": 54,
+    "name": "OLL 54",
+    "group": "L-shape cases",
+    "algorithm": "r U R' U R U' R' U R U2 r'",
+    "alternatives": [],
+    "preview": {
+      "U": "BUBFUUFRF",
+      "F": "LUR",
+      "R": "ULU",
+      "B": "RBL",
+      "L": "UUU"
+    }
+  },
+  {
+    "id": "oll-55",
+    "set": "OLL",
+    "number": 55,
+    "name": "OLL 55",
+    "group": "Line cases",
+    "algorithm": "R' F U R U' R2 F' R2 U R' U' R",
+    "alternatives": [],
+    "preview": {
+      "U": "FFBUUURRR",
+      "F": "UUU",
+      "R": "FBL",
+      "B": "UUU",
+      "L": "LLB"
+    }
+  },
+  {
+    "id": "oll-56",
+    "set": "OLL",
+    "number": 56,
+    "name": "OLL 56",
+    "group": "Line cases",
+    "algorithm": "r U r' U R U' R' U R U' M' U' r'",
+    "alternatives": [],
+    "preview": {
+      "U": "BFBUUUFRF",
+      "F": "LUR",
+      "R": "UBU",
+      "B": "RUL",
+      "L": "ULU"
+    }
+  },
+  {
+    "id": "oll-57",
+    "set": "OLL",
+    "number": 57,
+    "name": "OLL 57",
+    "group": "Line cases",
+    "algorithm": "R U R' U' M' U R U' r'",
+    "alternatives": [],
+    "preview": {
+      "U": "UFUUUUURU",
+      "F": "FUF",
+      "R": "RBR",
+      "B": "BUB",
+      "L": "LLL"
+    }
+  },
+  {
+    "id": "pll-Aa",
+    "set": "PLL",
+    "number": null,
+    "name": "Aa perm",
+    "group": "Corners only",
+    "algorithm": "x L2 D2 L' U' L D2 L' U L'",
+    "alternatives": [
+      "y x R' U R' D2 R U' R' D2 R2",
+      "R' F R' B2 R F' R' B2 R2"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "LFF",
+      "R": "RRL",
+      "B": "FBR",
+      "L": "BLB"
+    }
+  },
+  {
+    "id": "pll-Ab",
+    "set": "PLL",
+    "number": null,
+    "name": "Ab perm",
+    "group": "Corners only",
+    "algorithm": "x R2 D2 R U R' D2 R U' R",
+    "alternatives": [
+      "R B' R F2 R' B R F2 R2"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FFR",
+      "R": "BRB",
+      "B": "LBF",
+      "L": "RLL"
+    }
+  },
+  {
+    "id": "pll-E",
+    "set": "PLL",
+    "number": null,
+    "name": "E perm",
+    "group": "Corners only",
+    "algorithm": "x' L' U L D' L' U' L D L' U' L D' L' U L D",
+    "alternatives": [
+      "R B' R' F R B R' F' R B R' F R B' R' F'"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "LFR",
+      "R": "BRF",
+      "B": "RBL",
+      "L": "FLB"
+    }
+  },
+  {
+    "id": "pll-Ua",
+    "set": "PLL",
+    "number": null,
+    "name": "Ua perm",
+    "group": "Edges only",
+    "algorithm": "R U' R U R U R U' R' U' R2",
+    "alternatives": [
+      "M2 U M U2 M' U M2"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FRF",
+      "R": "RLR",
+      "B": "BBB",
+      "L": "LFL"
+    }
+  },
+  {
+    "id": "pll-Ub",
+    "set": "PLL",
+    "number": null,
+    "name": "Ub perm",
+    "group": "Edges only",
+    "algorithm": "R2 U R U R' U' R' U' R' U R'",
+    "alternatives": [
+      "M2 U' M U2 M' U' M2"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FLF",
+      "R": "RFR",
+      "B": "BBB",
+      "L": "LRL"
+    }
+  },
+  {
+    "id": "pll-H",
+    "set": "PLL",
+    "number": null,
+    "name": "H perm",
+    "group": "Edges only",
+    "algorithm": "M2 U M2 U2 M2 U M2",
+    "alternatives": [
+      "M2 U' M2 U2 M2 U' M2"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FBF",
+      "R": "RLR",
+      "B": "BFB",
+      "L": "LRL"
+    }
+  },
+  {
+    "id": "pll-Z",
+    "set": "PLL",
+    "number": null,
+    "name": "Z perm",
+    "group": "Edges only",
+    "algorithm": "M' U M2 U M2 U M' U2 M2",
+    "alternatives": [
+      "M2 U M2 U M' U2 M2 U2 M' U2"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "LBL",
+      "R": "FRF",
+      "B": "RFR",
+      "L": "BLB"
+    }
+  },
+  {
+    "id": "pll-Ga",
+    "set": "PLL",
+    "number": null,
+    "name": "Ga perm",
+    "group": "G perm",
+    "algorithm": "R2 U R' U R' U' R U' R2 U' D R' U R D'",
+    "alternatives": [
+      "R2 u R' U R' U' R u' R2 y' R' U R"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FRR",
+      "R": "BLF",
+      "B": "RFB",
+      "L": "LBL"
+    }
+  },
+  {
+    "id": "pll-Gb",
+    "set": "PLL",
+    "number": null,
+    "name": "Gb perm",
+    "group": "G perm",
+    "algorithm": "R' U' R U D' R2 U R' U R U' R U' R2 D",
+    "alternatives": [
+      "F' U' F R2 u R' U R U' R u' R2",
+      "R' U' R y R2 u R' U R U' R u' R2"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FBR",
+      "R": "BFF",
+      "B": "RLB",
+      "L": "LRL"
+    }
+  },
+  {
+    "id": "pll-Gc",
+    "set": "PLL",
+    "number": null,
+    "name": "Gc perm",
+    "group": "G perm",
+    "algorithm": "R2 U' R U' R U R' U R2 U D' R U' R' D",
+    "alternatives": [
+      "R2 u' R U' R U R' u R2 y R U' R'"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FBR",
+      "R": "BLF",
+      "B": "RRB",
+      "L": "LFL"
+    }
+  },
+  {
+    "id": "pll-Gd",
+    "set": "PLL",
+    "number": null,
+    "name": "Gd perm",
+    "group": "G perm",
+    "algorithm": "R U R' U' D R2 U' R U' R' U R' U R2 D'",
+    "alternatives": [
+      "R U R' y' R2 u' R U' R' U R' u R2"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FLR",
+      "R": "BBF",
+      "B": "RFB",
+      "L": "LRL"
+    }
+  },
+  {
+    "id": "pll-T",
+    "set": "PLL",
+    "number": null,
+    "name": "T perm",
+    "group": "Adjacent swap",
+    "algorithm": "R U R' U' R' F R2 U' R' U' R U R' F'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FFR",
+      "R": "BLF",
+      "B": "RBB",
+      "L": "LRL"
+    }
+  },
+  {
+    "id": "pll-F",
+    "set": "PLL",
+    "number": null,
+    "name": "F perm",
+    "group": "Adjacent swap",
+    "algorithm": "R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R",
+    "alternatives": [
+      "R' U2 R' d' R' F' R2 U' R' U R' F R U' F"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FBR",
+      "R": "BRF",
+      "B": "RFB",
+      "L": "LLL"
+    }
+  },
+  {
+    "id": "pll-Ja",
+    "set": "PLL",
+    "number": null,
+    "name": "Ja perm",
+    "group": "Adjacent swap",
+    "algorithm": "x R2 F R F' R U2 r' U r U2",
+    "alternatives": [
+      "R' U L' U2 R U' R' U2 R L"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FFR",
+      "R": "BBF",
+      "B": "RRB",
+      "L": "LLL"
+    }
+  },
+  {
+    "id": "pll-Jb",
+    "set": "PLL",
+    "number": null,
+    "name": "Jb perm",
+    "group": "Adjacent swap",
+    "algorithm": "R U R' F' R U R' U' R' F R2 U' R'",
+    "alternatives": [
+      "R U2 R' U' R U2 L' U R' U' L"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "LFF",
+      "R": "RLL",
+      "B": "FRR",
+      "L": "BBB"
+    }
+  },
+  {
+    "id": "pll-Ra",
+    "set": "PLL",
+    "number": null,
+    "name": "Ra perm",
+    "group": "Adjacent swap",
+    "algorithm": "R U' R' U' R U R D R' U' R D' R' U2 R'",
+    "alternatives": [
+      "R U R' F' R U2 R' U2 R' F R U R U2 R' U'"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "LLF",
+      "R": "RFL",
+      "B": "FBR",
+      "L": "BRB"
+    }
+  },
+  {
+    "id": "pll-Rb",
+    "set": "PLL",
+    "number": null,
+    "name": "Rb perm",
+    "group": "Adjacent swap",
+    "algorithm": "R2 F R U R U' R' F' R U2 R' U2 R",
+    "alternatives": [
+      "R' U2 R U2 R' F R U R' U' R' F' R2"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "RFB",
+      "R": "LBR",
+      "B": "BLL",
+      "L": "FRF"
+    }
+  },
+  {
+    "id": "pll-Na",
+    "set": "PLL",
+    "number": null,
+    "name": "Na perm",
+    "group": "Adjacent swap",
+    "algorithm": "R U R' U R U R' F' R U R' U' R' F R2 U' R' U2 R U' R'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "BFF",
+      "R": "RLL",
+      "B": "FBB",
+      "L": "LRR"
+    }
+  },
+  {
+    "id": "pll-Nb",
+    "set": "PLL",
+    "number": null,
+    "name": "Nb perm",
+    "group": "Adjacent swap",
+    "algorithm": "r' D' F r U' r' F' D r2 U r' U' r' F r F'",
+    "alternatives": [
+      "R' U R U' R' F' U' F R U R' F R' F' R U' R"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FFB",
+      "R": "LLR",
+      "B": "BBF",
+      "L": "RRL"
+    }
+  },
+  {
+    "id": "pll-V",
+    "set": "PLL",
+    "number": null,
+    "name": "V perm",
+    "group": "Diagonal swap",
+    "algorithm": "R' U R' U' y R' F' R2 U' R' U R' F R F",
+    "alternatives": [
+      "R' U R' d' R' F' R2 U' R' U R' F R F"
+    ],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FFB",
+      "R": "LBR",
+      "B": "BRF",
+      "L": "RLL"
+    }
+  },
+  {
+    "id": "pll-Y",
+    "set": "PLL",
+    "number": null,
+    "name": "Y perm",
+    "group": "Diagonal swap",
+    "algorithm": "F R U' R' U' R U R' F' R U R' U' R' F R F'",
+    "alternatives": [],
+    "preview": {
+      "U": "UUUUUUUUU",
+      "F": "FFB",
+      "R": "LRR",
+      "B": "BLF",
+      "L": "RBL"
+    }
+  }
+]

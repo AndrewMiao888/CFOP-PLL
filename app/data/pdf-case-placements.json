@@ -1,0 +1,2137 @@
+{
+  "f2l-1": {
+    "page": 2,
+    "kind": "f2l",
+    "x": 78,
+    "top": 134,
+    "bottom": 427,
+    "diagram": [
+      89,
+      275,
+      191,
+      360
+    ]
+  },
+  "f2l-4": {
+    "page": 2,
+    "kind": "f2l",
+    "x": 605,
+    "top": 134,
+    "bottom": 427,
+    "diagram": [
+      617,
+      275,
+      718,
+      360
+    ]
+  },
+  "f2l-2": {
+    "page": 2,
+    "kind": "f2l",
+    "x": 78,
+    "top": 443,
+    "bottom": 757,
+    "diagram": [
+      88,
+      546,
+      190,
+      646
+    ]
+  },
+  "f2l-3": {
+    "page": 2,
+    "kind": "f2l",
+    "x": 605,
+    "top": 443,
+    "bottom": 713,
+    "diagram": [
+      617,
+      546,
+      719,
+      646
+    ]
+  },
+  "f2l-16": {
+    "page": 2,
+    "kind": "f2l",
+    "x": 78,
+    "top": 773,
+    "bottom": 963,
+    "diagram": [
+      88,
+      848,
+      190,
+      948
+    ]
+  },
+  "f2l-34": {
+    "page": 2,
+    "kind": "f2l",
+    "x": 605,
+    "top": 773,
+    "bottom": 963,
+    "diagram": [
+      617,
+      848,
+      719,
+      948
+    ]
+  },
+  "f2l-17": {
+    "page": 2,
+    "kind": "f2l",
+    "x": 78,
+    "top": 979,
+    "bottom": 1169,
+    "diagram": [
+      88,
+      1057,
+      190,
+      1154
+    ]
+  },
+  "f2l-35": {
+    "page": 2,
+    "kind": "f2l",
+    "x": 605,
+    "top": 979,
+    "bottom": 1169,
+    "diagram": [
+      617,
+      1057,
+      719,
+      1154
+    ]
+  },
+  "f2l-18": {
+    "page": 2,
+    "kind": "f2l",
+    "x": 78,
+    "top": 1185,
+    "bottom": 1540,
+    "diagram": [
+      88,
+      1338,
+      190,
+      1435
+    ]
+  },
+  "f2l-29": {
+    "page": 2,
+    "kind": "f2l",
+    "x": 605,
+    "top": 1185,
+    "bottom": 1540,
+    "diagram": [
+      617,
+      1338,
+      719,
+      1435
+    ]
+  },
+  "f2l-12": {
+    "page": 3,
+    "kind": "f2l",
+    "x": 78,
+    "top": 78,
+    "bottom": 264,
+    "diagram": [
+      88,
+      153,
+      190,
+      253
+    ]
+  },
+  "f2l-25": {
+    "page": 3,
+    "kind": "f2l",
+    "x": 605,
+    "top": 78,
+    "bottom": 264,
+    "diagram": [
+      617,
+      153,
+      719,
+      253
+    ]
+  },
+  "f2l-5": {
+    "page": 3,
+    "kind": "f2l",
+    "x": 78,
+    "top": 280,
+    "bottom": 586,
+    "diagram": [
+      88,
+      386,
+      190,
+      483
+    ]
+  },
+  "f2l-10": {
+    "page": 3,
+    "kind": "f2l",
+    "x": 605,
+    "top": 280,
+    "bottom": 542,
+    "diagram": [
+      617,
+      386,
+      719,
+      483
+    ]
+  },
+  "f2l-14": {
+    "page": 3,
+    "kind": "f2l",
+    "x": 78,
+    "top": 602,
+    "bottom": 938,
+    "diagram": [
+      88,
+      767,
+      190,
+      860
+    ]
+  },
+  "f2l-28": {
+    "page": 3,
+    "kind": "f2l",
+    "x": 605,
+    "top": 602,
+    "bottom": 938,
+    "diagram": [
+      617,
+      767,
+      719,
+      860
+    ]
+  },
+  "f2l-8": {
+    "page": 3,
+    "kind": "f2l",
+    "x": 78,
+    "top": 954,
+    "bottom": 1140,
+    "diagram": [
+      88,
+      1044,
+      190,
+      1137
+    ]
+  },
+  "f2l-11": {
+    "page": 3,
+    "kind": "f2l",
+    "x": 605,
+    "top": 954,
+    "bottom": 1140,
+    "diagram": [
+      617,
+      1044,
+      719,
+      1137
+    ]
+  },
+  "f2l-6": {
+    "page": 3,
+    "kind": "f2l",
+    "x": 78,
+    "top": 1156,
+    "bottom": 1536,
+    "diagram": [
+      89,
+      1250,
+      190,
+      1344
+    ]
+  },
+  "f2l-9": {
+    "page": 3,
+    "kind": "f2l",
+    "x": 605,
+    "top": 1156,
+    "bottom": 1536,
+    "diagram": [
+      617,
+      1250,
+      718,
+      1344
+    ]
+  },
+  "f2l-36": {
+    "page": 4,
+    "kind": "f2l",
+    "x": 78,
+    "top": 134,
+    "bottom": 474,
+    "diagram": [
+      89,
+      292,
+      190,
+      360
+    ]
+  },
+  "f2l-7": {
+    "page": 4,
+    "kind": "f2l",
+    "x": 605,
+    "top": 134,
+    "bottom": 474,
+    "diagram": [
+      616,
+      316,
+      717,
+      384
+    ]
+  },
+  "f2l-15": {
+    "page": 4,
+    "kind": "f2l",
+    "x": 78,
+    "top": 490,
+    "bottom": 870,
+    "diagram": [
+      89,
+      689,
+      190,
+      763
+    ]
+  },
+  "f2l-22": {
+    "page": 4,
+    "kind": "f2l",
+    "x": 605,
+    "top": 490,
+    "bottom": 870,
+    "diagram": [
+      616,
+      689,
+      716,
+      763
+    ]
+  },
+  "f2l-27": {
+    "page": 4,
+    "kind": "f2l",
+    "x": 78,
+    "top": 893,
+    "bottom": 1273,
+    "diagram": [
+      89,
+      1021,
+      190,
+      1096
+    ]
+  },
+  "f2l-13": {
+    "page": 4,
+    "kind": "f2l",
+    "x": 605,
+    "top": 893,
+    "bottom": 1273,
+    "diagram": [
+      616,
+      1021,
+      717,
+      1096
+    ]
+  },
+  "f2l-20": {
+    "page": 5,
+    "kind": "f2l",
+    "x": 78,
+    "top": 134,
+    "bottom": 380,
+    "diagram": [
+      88,
+      255,
+      190,
+      337
+    ]
+  },
+  "f2l-31": {
+    "page": 5,
+    "kind": "f2l",
+    "x": 605,
+    "top": 134,
+    "bottom": 380,
+    "diagram": [
+      617,
+      255,
+      719,
+      337
+    ]
+  },
+  "f2l-21": {
+    "page": 5,
+    "kind": "f2l",
+    "x": 78,
+    "top": 396,
+    "bottom": 586,
+    "diagram": [
+      88,
+      486,
+      190,
+      571
+    ]
+  },
+  "f2l-30": {
+    "page": 5,
+    "kind": "f2l",
+    "x": 605,
+    "top": 396,
+    "bottom": 586,
+    "diagram": [
+      617,
+      486,
+      719,
+      571
+    ]
+  },
+  "f2l-23": {
+    "page": 5,
+    "kind": "f2l",
+    "x": 78,
+    "top": 602,
+    "bottom": 982,
+    "diagram": [
+      89,
+      794,
+      190,
+      875
+    ]
+  },
+  "f2l-33": {
+    "page": 5,
+    "kind": "f2l",
+    "x": 605,
+    "top": 602,
+    "bottom": 982,
+    "diagram": [
+      617,
+      794,
+      718,
+      875
+    ]
+  },
+  "f2l-19": {
+    "page": 5,
+    "kind": "f2l",
+    "x": 78,
+    "top": 1005,
+    "bottom": 1195,
+    "diagram": [
+      88,
+      1095,
+      190,
+      1180
+    ]
+  },
+  "f2l-32": {
+    "page": 5,
+    "kind": "f2l",
+    "x": 605,
+    "top": 1005,
+    "bottom": 1195,
+    "diagram": [
+      617,
+      1095,
+      719,
+      1180
+    ]
+  },
+  "f2l-24": {
+    "page": 5,
+    "kind": "f2l",
+    "x": 78,
+    "top": 1211,
+    "bottom": 1540,
+    "diagram": [
+      88,
+      1332,
+      190,
+      1414
+    ]
+  },
+  "f2l-26": {
+    "page": 5,
+    "kind": "f2l",
+    "x": 605,
+    "top": 1211,
+    "bottom": 1540,
+    "diagram": [
+      617,
+      1332,
+      719,
+      1414
+    ]
+  },
+  "f2l-40": {
+    "page": 6,
+    "kind": "f2l",
+    "x": 78,
+    "top": 134,
+    "bottom": 427,
+    "diagram": [
+      89,
+      292,
+      190,
+      368
+    ]
+  },
+  "f2l-39": {
+    "page": 6,
+    "kind": "f2l",
+    "x": 605,
+    "top": 134,
+    "bottom": 427,
+    "diagram": [
+      616,
+      292,
+      717,
+      369
+    ]
+  },
+  "f2l-37": {
+    "page": 6,
+    "kind": "f2l",
+    "x": 78,
+    "top": 443,
+    "bottom": 736,
+    "diagram": [
+      89,
+      601,
+      190,
+      677
+    ]
+  },
+  "f2l-38": {
+    "page": 6,
+    "kind": "f2l",
+    "x": 605,
+    "top": 443,
+    "bottom": 736,
+    "diagram": [
+      616,
+      601,
+      717,
+      678
+    ]
+  },
+  "f2l-41": {
+    "page": 6,
+    "kind": "f2l",
+    "x": 78,
+    "top": 752,
+    "bottom": 1132,
+    "diagram": [
+      89,
+      957,
+      190,
+      1034
+    ]
+  },
+  "f2l-edge-wrong-1": {
+    "page": 7,
+    "kind": "f2l",
+    "x": 78,
+    "top": 134,
+    "bottom": 324,
+    "diagram": [
+      107,
+      241,
+      190,
+      309
+    ]
+  },
+  "f2l-edge-wrong-2": {
+    "page": 7,
+    "kind": "f2l",
+    "x": 605,
+    "top": 134,
+    "bottom": 324,
+    "diagram": [
+      617,
+      241,
+      700,
+      309
+    ]
+  },
+  "f2l-edge-wrong-3": {
+    "page": 7,
+    "kind": "f2l",
+    "x": 78,
+    "top": 340,
+    "bottom": 530,
+    "diagram": [
+      107,
+      447,
+      190,
+      515
+    ]
+  },
+  "f2l-edge-wrong-4": {
+    "page": 7,
+    "kind": "f2l",
+    "x": 605,
+    "top": 340,
+    "bottom": 530,
+    "diagram": [
+      617,
+      447,
+      700,
+      515
+    ]
+  },
+  "f2l-edge-wrong-5": {
+    "page": 7,
+    "kind": "f2l",
+    "x": 78,
+    "top": 546,
+    "bottom": 792,
+    "diagram": [
+      107,
+      669,
+      180,
+      735
+    ]
+  },
+  "f2l-edge-wrong-6": {
+    "page": 7,
+    "kind": "f2l",
+    "x": 605,
+    "top": 546,
+    "bottom": 792,
+    "diagram": [
+      634,
+      655,
+      707,
+      721
+    ]
+  },
+  "f2l-edge-wrong-7": {
+    "page": 7,
+    "kind": "f2l",
+    "x": 78,
+    "top": 808,
+    "bottom": 998,
+    "diagram": [
+      107,
+      908,
+      190,
+      983
+    ]
+  },
+  "f2l-edge-wrong-8": {
+    "page": 7,
+    "kind": "f2l",
+    "x": 605,
+    "top": 808,
+    "bottom": 998,
+    "diagram": [
+      617,
+      908,
+      700,
+      983
+    ]
+  },
+  "f2l-edge-wrong-9": {
+    "page": 7,
+    "kind": "f2l",
+    "x": 78,
+    "top": 1014,
+    "bottom": 1394,
+    "diagram": [
+      107,
+      1189,
+      190,
+      1264
+    ]
+  },
+  "f2l-edge-wrong-10": {
+    "page": 7,
+    "kind": "f2l",
+    "x": 605,
+    "top": 1014,
+    "bottom": 1394,
+    "diagram": [
+      617,
+      1189,
+      700,
+      1264
+    ]
+  },
+  "f2l-edge-wrong-11": {
+    "page": 8,
+    "kind": "f2l",
+    "x": 78,
+    "top": 78,
+    "bottom": 324,
+    "diagram": [
+      88,
+      206,
+      179,
+      281
+    ]
+  },
+  "f2l-edge-wrong-12": {
+    "page": 8,
+    "kind": "f2l",
+    "x": 605,
+    "top": 78,
+    "bottom": 324,
+    "diagram": [
+      627,
+      206,
+      719,
+      281
+    ]
+  },
+  "f2l-edge-wrong-13": {
+    "page": 8,
+    "kind": "f2l",
+    "x": 78,
+    "top": 340,
+    "bottom": 633,
+    "diagram": [
+      89,
+      492,
+      179,
+      566
+    ]
+  },
+  "f2l-edge-wrong-14": {
+    "page": 8,
+    "kind": "f2l",
+    "x": 605,
+    "top": 340,
+    "bottom": 633,
+    "diagram": [
+      627,
+      492,
+      719,
+      566
+    ]
+  },
+  "f2l-edge-wrong-15": {
+    "page": 8,
+    "kind": "f2l",
+    "x": 78,
+    "top": 649,
+    "bottom": 989,
+    "diagram": [
+      107,
+      810,
+      180,
+      885
+    ]
+  },
+  "f2l-edge-wrong-16": {
+    "page": 8,
+    "kind": "f2l",
+    "x": 605,
+    "top": 649,
+    "bottom": 989,
+    "diagram": [
+      634,
+      810,
+      707,
+      885
+    ]
+  },
+  "f2l-edge-wrong-17": {
+    "page": 8,
+    "kind": "f2l",
+    "x": 78,
+    "top": 1005,
+    "bottom": 1385,
+    "diagram": [
+      107,
+      1190,
+      180,
+      1264
+    ]
+  },
+  "f2l-edge-wrong-18": {
+    "page": 8,
+    "kind": "f2l",
+    "x": 605,
+    "top": 1005,
+    "bottom": 1385,
+    "diagram": [
+      634,
+      1213,
+      707,
+      1288
+    ]
+  },
+  "f2l-corner-wrong-1": {
+    "page": 9,
+    "kind": "f2l",
+    "x": 78,
+    "top": 134,
+    "bottom": 380,
+    "diagram": [
+      107,
+      252,
+      181,
+      345
+    ]
+  },
+  "f2l-corner-wrong-2": {
+    "page": 9,
+    "kind": "f2l",
+    "x": 605,
+    "top": 134,
+    "bottom": 380,
+    "diagram": [
+      626,
+      252,
+      700,
+      346
+    ]
+  },
+  "f2l-corner-wrong-3": {
+    "page": 9,
+    "kind": "f2l",
+    "x": 78,
+    "top": 396,
+    "bottom": 586,
+    "diagram": [
+      107,
+      486,
+      181,
+      580
+    ]
+  },
+  "f2l-corner-wrong-4": {
+    "page": 9,
+    "kind": "f2l",
+    "x": 605,
+    "top": 396,
+    "bottom": 586,
+    "diagram": [
+      626,
+      486,
+      700,
+      579
+    ]
+  },
+  "f2l-corner-wrong-5": {
+    "page": 9,
+    "kind": "f2l",
+    "x": 78,
+    "top": 602,
+    "bottom": 848,
+    "diagram": [
+      107,
+      720,
+      181,
+      813
+    ]
+  },
+  "f2l-corner-wrong-6": {
+    "page": 9,
+    "kind": "f2l",
+    "x": 605,
+    "top": 602,
+    "bottom": 848,
+    "diagram": [
+      626,
+      720,
+      700,
+      813
+    ]
+  },
+  "f2l-corner-wrong-7": {
+    "page": 9,
+    "kind": "f2l",
+    "x": 78,
+    "top": 864,
+    "bottom": 1157,
+    "diagram": [
+      107,
+      1005,
+      181,
+      1098
+    ]
+  },
+  "f2l-corner-wrong-8": {
+    "page": 9,
+    "kind": "f2l",
+    "x": 605,
+    "top": 864,
+    "bottom": 1157,
+    "diagram": [
+      626,
+      1005,
+      700,
+      1098
+    ]
+  },
+  "f2l-corner-wrong-9": {
+    "page": 9,
+    "kind": "f2l",
+    "x": 78,
+    "top": 1173,
+    "bottom": 1540,
+    "diagram": [
+      107,
+      1267,
+      181,
+      1360
+    ]
+  },
+  "f2l-corner-wrong-10": {
+    "page": 9,
+    "kind": "f2l",
+    "x": 605,
+    "top": 1173,
+    "bottom": 1540,
+    "diagram": [
+      626,
+      1267,
+      700,
+      1360
+    ]
+  },
+  "f2l-corner-wrong-11": {
+    "page": 10,
+    "kind": "f2l",
+    "x": 78,
+    "top": 78,
+    "bottom": 324,
+    "diagram": [
+      107,
+      196,
+      181,
+      289
+    ]
+  },
+  "f2l-corner-wrong-12": {
+    "page": 10,
+    "kind": "f2l",
+    "x": 605,
+    "top": 78,
+    "bottom": 324,
+    "diagram": [
+      626,
+      196,
+      700,
+      289
+    ]
+  },
+  "f2l-corner-wrong-13": {
+    "page": 10,
+    "kind": "f2l",
+    "x": 78,
+    "top": 340,
+    "bottom": 633,
+    "diagram": [
+      107,
+      481,
+      181,
+      574
+    ]
+  },
+  "f2l-corner-wrong-14": {
+    "page": 10,
+    "kind": "f2l",
+    "x": 605,
+    "top": 340,
+    "bottom": 633,
+    "diagram": [
+      626,
+      481,
+      700,
+      574
+    ]
+  },
+  "f2l-corner-wrong-15": {
+    "page": 10,
+    "kind": "f2l",
+    "x": 78,
+    "top": 649,
+    "bottom": 839,
+    "diagram": [
+      107,
+      739,
+      181,
+      832
+    ]
+  },
+  "f2l-corner-wrong-16": {
+    "page": 10,
+    "kind": "f2l",
+    "x": 605,
+    "top": 649,
+    "bottom": 839,
+    "diagram": [
+      626,
+      739,
+      700,
+      832
+    ]
+  },
+  "f2l-corner-wrong-17": {
+    "page": 10,
+    "kind": "f2l",
+    "x": 78,
+    "top": 855,
+    "bottom": 1235,
+    "diagram": [
+      107,
+      996,
+      181,
+      1089
+    ]
+  },
+  "f2l-corner-wrong-18": {
+    "page": 10,
+    "kind": "f2l",
+    "x": 605,
+    "top": 855,
+    "bottom": 1235,
+    "diagram": [
+      626,
+      996,
+      700,
+      1089
+    ]
+  },
+  "oll-27": {
+    "page": 12,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 109.6,
+    "algorithmTop": 130.8,
+    "algorithmBottom": 155.9,
+    "diagram": [
+      89,
+      105,
+      148,
+      165
+    ]
+  },
+  "oll-26": {
+    "page": 12,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 109.6,
+    "algorithmTop": 130.8,
+    "algorithmBottom": 155.9,
+    "diagram": [
+      339,
+      105,
+      398,
+      165
+    ]
+  },
+  "oll-21": {
+    "page": 12,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 204.6,
+    "algorithmTop": 225.8,
+    "algorithmBottom": 250.9,
+    "diagram": [
+      89,
+      200,
+      148,
+      260
+    ]
+  },
+  "oll-22": {
+    "page": 12,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 204.6,
+    "algorithmTop": 225.8,
+    "algorithmBottom": 250.9,
+    "diagram": [
+      339,
+      200,
+      398,
+      260
+    ]
+  },
+  "oll-24": {
+    "page": 12,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 299.6,
+    "algorithmTop": 320.8,
+    "algorithmBottom": 345.9,
+    "diagram": [
+      89,
+      295,
+      148,
+      355
+    ]
+  },
+  "oll-23": {
+    "page": 12,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 299.6,
+    "algorithmTop": 320.8,
+    "algorithmBottom": 345.9,
+    "diagram": [
+      339,
+      295,
+      398,
+      355
+    ]
+  },
+  "oll-25": {
+    "page": 12,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 394.6,
+    "algorithmTop": 415.8,
+    "algorithmBottom": 440.9,
+    "diagram": [
+      89,
+      390,
+      148,
+      450
+    ]
+  },
+  "oll-45": {
+    "page": 12,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 536.6,
+    "algorithmTop": 557.8,
+    "algorithmBottom": 582.9,
+    "diagram": [
+      89,
+      532,
+      148,
+      592
+    ]
+  },
+  "oll-33": {
+    "page": 12,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 535.6,
+    "algorithmTop": 556.8,
+    "algorithmBottom": 581.9,
+    "diagram": [
+      339,
+      531,
+      398,
+      591
+    ]
+  },
+  "oll-6": {
+    "page": 12,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 677.6,
+    "algorithmTop": 698.8,
+    "algorithmBottom": 723.9,
+    "diagram": [
+      89,
+      673,
+      148,
+      733
+    ]
+  },
+  "oll-5": {
+    "page": 12,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 677.6,
+    "algorithmTop": 698.8,
+    "algorithmBottom": 723.9,
+    "diagram": [
+      339,
+      673,
+      398,
+      733
+    ]
+  },
+  "oll-28": {
+    "page": 13,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 109.6,
+    "algorithmTop": 130.8,
+    "algorithmBottom": 155.9,
+    "diagram": [
+      89,
+      105,
+      148,
+      165
+    ]
+  },
+  "oll-57": {
+    "page": 13,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 109.6,
+    "algorithmTop": 130.8,
+    "algorithmBottom": 155.9,
+    "diagram": [
+      339,
+      105,
+      398,
+      165
+    ]
+  },
+  "oll-7": {
+    "page": 13,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 250.6,
+    "algorithmTop": 271.8,
+    "algorithmBottom": 296.9,
+    "diagram": [
+      89,
+      246,
+      148,
+      306
+    ]
+  },
+  "oll-8": {
+    "page": 13,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 250.6,
+    "algorithmTop": 271.8,
+    "algorithmBottom": 296.9,
+    "diagram": [
+      339,
+      246,
+      398,
+      306
+    ]
+  },
+  "oll-11": {
+    "page": 13,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 345.6,
+    "algorithmTop": 366.8,
+    "algorithmBottom": 391.9,
+    "diagram": [
+      89,
+      341,
+      148,
+      401
+    ]
+  },
+  "oll-12": {
+    "page": 13,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 345.6,
+    "algorithmTop": 366.8,
+    "algorithmBottom": 391.9,
+    "diagram": [
+      339,
+      341,
+      398,
+      401
+    ]
+  },
+  "oll-40": {
+    "page": 13,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 440.6,
+    "algorithmTop": 461.8,
+    "algorithmBottom": 486.9,
+    "diagram": [
+      89,
+      436,
+      148,
+      496
+    ]
+  },
+  "oll-39": {
+    "page": 13,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 440.6,
+    "algorithmTop": 461.8,
+    "algorithmBottom": 486.9,
+    "diagram": [
+      339,
+      436,
+      398,
+      496
+    ]
+  },
+  "oll-44": {
+    "page": 13,
+    "kind": "oll",
+    "x": 153.1,
+    "top": 581.6,
+    "algorithmTop": 602.8,
+    "algorithmBottom": 627.9,
+    "diagram": [
+      88,
+      577,
+      147,
+      637
+    ]
+  },
+  "oll-43": {
+    "page": 13,
+    "kind": "oll",
+    "x": 403.1,
+    "top": 581.6,
+    "algorithmTop": 602.8,
+    "algorithmBottom": 627.9,
+    "diagram": [
+      338,
+      577,
+      397,
+      637
+    ]
+  },
+  "oll-31": {
+    "page": 13,
+    "kind": "oll",
+    "x": 153.1,
+    "top": 676.6,
+    "algorithmTop": 697.8,
+    "algorithmBottom": 722.9,
+    "diagram": [
+      88,
+      672,
+      147,
+      732
+    ]
+  },
+  "oll-32": {
+    "page": 13,
+    "kind": "oll",
+    "x": 403.1,
+    "top": 676.6,
+    "algorithmTop": 697.8,
+    "algorithmBottom": 722.9,
+    "diagram": [
+      338,
+      672,
+      397,
+      732
+    ]
+  },
+  "oll-46": {
+    "page": 14,
+    "kind": "oll",
+    "x": 153.1,
+    "top": 109.6,
+    "algorithmTop": 130.8,
+    "algorithmBottom": 155.9,
+    "diagram": [
+      88,
+      105,
+      147,
+      165
+    ]
+  },
+  "oll-34": {
+    "page": 14,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 109.6,
+    "algorithmTop": 130.8,
+    "algorithmBottom": 155.9,
+    "diagram": [
+      339,
+      105,
+      398,
+      165
+    ]
+  },
+  "oll-37": {
+    "page": 14,
+    "kind": "oll",
+    "x": 153.1,
+    "top": 253.6,
+    "algorithmTop": 274.8,
+    "algorithmBottom": 299.9,
+    "diagram": [
+      88,
+      249,
+      147,
+      309
+    ]
+  },
+  "oll-35": {
+    "page": 14,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 250.6,
+    "algorithmTop": 271.8,
+    "algorithmBottom": 296.9,
+    "diagram": [
+      339,
+      246,
+      398,
+      306
+    ]
+  },
+  "oll-9": {
+    "page": 14,
+    "kind": "oll",
+    "x": 153.1,
+    "top": 348.6,
+    "algorithmTop": 369.8,
+    "algorithmBottom": 394.9,
+    "diagram": [
+      88,
+      344,
+      147,
+      404
+    ]
+  },
+  "oll-10": {
+    "page": 14,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 348.6,
+    "algorithmTop": 369.8,
+    "algorithmBottom": 394.9,
+    "diagram": [
+      339,
+      344,
+      398,
+      404
+    ]
+  },
+  "oll-48": {
+    "page": 14,
+    "kind": "oll",
+    "x": 153.1,
+    "top": 489.6,
+    "algorithmTop": 510.8,
+    "algorithmBottom": 535.9,
+    "diagram": [
+      88,
+      485,
+      147,
+      545
+    ]
+  },
+  "oll-47": {
+    "page": 14,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 489.6,
+    "algorithmTop": 510.8,
+    "algorithmBottom": 535.9,
+    "diagram": [
+      339,
+      485,
+      398,
+      545
+    ]
+  },
+  "oll-53": {
+    "page": 14,
+    "kind": "oll",
+    "x": 153.1,
+    "top": 584.6,
+    "algorithmTop": 605.8,
+    "algorithmBottom": 630.9,
+    "diagram": [
+      88,
+      580,
+      147,
+      640
+    ]
+  },
+  "oll-54": {
+    "page": 14,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 584.6,
+    "algorithmTop": 605.8,
+    "algorithmBottom": 630.9,
+    "diagram": [
+      339,
+      580,
+      398,
+      640
+    ]
+  },
+  "oll-50": {
+    "page": 14,
+    "kind": "oll",
+    "x": 153.1,
+    "top": 679.6,
+    "algorithmTop": 700.8,
+    "algorithmBottom": 725.9,
+    "diagram": [
+      88,
+      675,
+      147,
+      735
+    ]
+  },
+  "oll-49": {
+    "page": 14,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 679.6,
+    "algorithmTop": 700.8,
+    "algorithmBottom": 725.9,
+    "diagram": [
+      339,
+      675,
+      398,
+      735
+    ]
+  },
+  "oll-38": {
+    "page": 15,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 112.6,
+    "algorithmTop": 133.8,
+    "algorithmBottom": 158.9,
+    "diagram": [
+      89,
+      108,
+      148,
+      168
+    ]
+  },
+  "oll-36": {
+    "page": 15,
+    "kind": "oll",
+    "x": 401.1,
+    "top": 112.6,
+    "algorithmTop": 133.8,
+    "algorithmBottom": 158.9,
+    "diagram": [
+      336,
+      108,
+      395,
+      168
+    ]
+  },
+  "oll-51": {
+    "page": 15,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 251.6,
+    "algorithmTop": 272.8,
+    "algorithmBottom": 297.9,
+    "diagram": [
+      89,
+      247,
+      148,
+      307
+    ]
+  },
+  "oll-52": {
+    "page": 15,
+    "kind": "oll",
+    "x": 401.1,
+    "top": 251.6,
+    "algorithmTop": 272.8,
+    "algorithmBottom": 297.9,
+    "diagram": [
+      336,
+      247,
+      395,
+      307
+    ]
+  },
+  "oll-56": {
+    "page": 15,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 347.8,
+    "algorithmTop": 368.9,
+    "algorithmBottom": 394.0,
+    "diagram": [
+      89,
+      344,
+      148,
+      403
+    ]
+  },
+  "oll-55": {
+    "page": 15,
+    "kind": "oll",
+    "x": 401.1,
+    "top": 348.6,
+    "algorithmTop": 369.8,
+    "algorithmBottom": 394.9,
+    "diagram": [
+      336,
+      344,
+      395,
+      404
+    ]
+  },
+  "oll-15": {
+    "page": 15,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 490.6,
+    "algorithmTop": 511.8,
+    "algorithmBottom": 536.9,
+    "diagram": [
+      89,
+      486,
+      148,
+      546
+    ]
+  },
+  "oll-16": {
+    "page": 15,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 490.6,
+    "algorithmTop": 511.8,
+    "algorithmBottom": 536.9,
+    "diagram": [
+      339,
+      486,
+      398,
+      546
+    ]
+  },
+  "oll-13": {
+    "page": 15,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 588.6,
+    "algorithmTop": 609.8,
+    "algorithmBottom": 634.9,
+    "diagram": [
+      89,
+      584,
+      148,
+      644
+    ]
+  },
+  "oll-14": {
+    "page": 15,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 588.6,
+    "algorithmTop": 609.8,
+    "algorithmBottom": 634.9,
+    "diagram": [
+      339,
+      584,
+      398,
+      644
+    ]
+  },
+  "oll-41": {
+    "page": 16,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 109.6,
+    "algorithmTop": 130.8,
+    "algorithmBottom": 155.9,
+    "diagram": [
+      89,
+      105,
+      148,
+      165
+    ]
+  },
+  "oll-42": {
+    "page": 16,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 109.6,
+    "algorithmTop": 130.8,
+    "algorithmBottom": 155.9,
+    "diagram": [
+      339,
+      105,
+      398,
+      165
+    ]
+  },
+  "oll-29": {
+    "page": 16,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 204.6,
+    "algorithmTop": 225.8,
+    "algorithmBottom": 250.9,
+    "diagram": [
+      89,
+      200,
+      148,
+      260
+    ]
+  },
+  "oll-30": {
+    "page": 16,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 204.6,
+    "algorithmTop": 225.8,
+    "algorithmBottom": 250.9,
+    "diagram": [
+      339,
+      200,
+      398,
+      260
+    ]
+  },
+  "oll-1": {
+    "page": 16,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 345.6,
+    "algorithmTop": 366.8,
+    "algorithmBottom": 391.9,
+    "diagram": [
+      89,
+      341,
+      148,
+      401
+    ]
+  },
+  "oll-2": {
+    "page": 16,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 345.6,
+    "algorithmTop": 366.8,
+    "algorithmBottom": 391.9,
+    "diagram": [
+      339,
+      341,
+      398,
+      401
+    ]
+  },
+  "oll-17": {
+    "page": 16,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 431.6,
+    "algorithmTop": 452.8,
+    "algorithmBottom": 477.9,
+    "diagram": [
+      89,
+      427,
+      148,
+      487
+    ]
+  },
+  "oll-20": {
+    "page": 16,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 431.6,
+    "algorithmTop": 452.8,
+    "algorithmBottom": 477.9,
+    "diagram": [
+      339,
+      427,
+      398,
+      487
+    ]
+  },
+  "oll-19": {
+    "page": 16,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 516.6,
+    "algorithmTop": 537.8,
+    "algorithmBottom": 562.9,
+    "diagram": [
+      89,
+      512,
+      148,
+      572
+    ]
+  },
+  "oll-18": {
+    "page": 16,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 516.6,
+    "algorithmTop": 537.8,
+    "algorithmBottom": 562.9,
+    "diagram": [
+      339,
+      512,
+      398,
+      572
+    ]
+  },
+  "oll-3": {
+    "page": 16,
+    "kind": "oll",
+    "x": 154.1,
+    "top": 602.6,
+    "algorithmTop": 623.8,
+    "algorithmBottom": 648.9,
+    "diagram": [
+      89,
+      598,
+      148,
+      658
+    ]
+  },
+  "oll-4": {
+    "page": 16,
+    "kind": "oll",
+    "x": 404.1,
+    "top": 602.6,
+    "algorithmTop": 623.8,
+    "algorithmBottom": 648.9,
+    "diagram": [
+      339,
+      598,
+      398,
+      658
+    ]
+  },
+  "pll-Ua": {
+    "page": 19,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      174.7,
+      378.1,
+      188.7
+    ],
+    "diagram": [
+      130,
+      177,
+      196,
+      243
+    ]
+  },
+  "pll-Ub": {
+    "page": 19,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      293.5,
+      384.3,
+      307.4
+    ],
+    "diagram": [
+      130,
+      296,
+      196,
+      361
+    ]
+  },
+  "pll-H": {
+    "page": 19,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      412.2,
+      358.3,
+      426.2
+    ],
+    "diagram": [
+      130,
+      415,
+      196,
+      480
+    ]
+  },
+  "pll-Z": {
+    "page": 19,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      531.0,
+      371.9,
+      544.9
+    ],
+    "diagram": [
+      130,
+      533,
+      196,
+      599
+    ]
+  },
+  "pll-Aa": {
+    "page": 20,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      174.7,
+      366.1,
+      188.7
+    ],
+    "diagram": [
+      130,
+      177,
+      196,
+      243
+    ]
+  },
+  "pll-Ab": {
+    "page": 20,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      293.5,
+      360.6,
+      307.4
+    ],
+    "diagram": [
+      130,
+      296,
+      196,
+      361
+    ]
+  },
+  "pll-E": {
+    "page": 20,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      412.2,
+      431.3,
+      426.2
+    ],
+    "diagram": [
+      130,
+      415,
+      196,
+      480
+    ]
+  },
+  "pll-T": {
+    "page": 21,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      174.7,
+      403.2,
+      188.7
+    ],
+    "diagram": [
+      130,
+      177,
+      196,
+      243
+    ]
+  },
+  "pll-F": {
+    "page": 21,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      293.5,
+      471.4,
+      307.4
+    ],
+    "diagram": [
+      130,
+      296,
+      196,
+      361
+    ]
+  },
+  "pll-Ja": {
+    "page": 21,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      412.2,
+      347.7,
+      426.2
+    ],
+    "diagram": [
+      130,
+      415,
+      196,
+      480
+    ]
+  },
+  "pll-Jb": {
+    "page": 21,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      554.7,
+      378.4,
+      568.7
+    ],
+    "diagram": [
+      131,
+      557,
+      196,
+      623
+    ]
+  },
+  "pll-Ra": {
+    "page": 22,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      91.1,
+      428.1,
+      105.1
+    ],
+    "diagram": [
+      130,
+      94,
+      196,
+      159
+    ]
+  },
+  "pll-Rb": {
+    "page": 22,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      209.9,
+      393.7,
+      223.8
+    ],
+    "diagram": [
+      130,
+      212,
+      196,
+      278
+    ]
+  },
+  "pll-Y": {
+    "page": 23,
+    "kind": "pll",
+    "algorithm": [
+      210.7,
+      174.7,
+      422.5,
+      188.7
+    ],
+    "diagram": [
+      133,
+      177,
+      199,
+      243
+    ]
+  },
+  "pll-V": {
+    "page": 23,
+    "kind": "pll",
+    "algorithm": [
+      210.7,
+      293.5,
+      412.3,
+      307.4
+    ],
+    "diagram": [
+      133,
+      296,
+      199,
+      361
+    ]
+  },
+  "pll-Na": {
+    "page": 23,
+    "kind": "pll",
+    "algorithm": [
+      210.7,
+      412.2,
+      509.5,
+      426.2
+    ],
+    "diagram": [
+      133,
+      415,
+      199,
+      480
+    ]
+  },
+  "pll-Nb": {
+    "page": 23,
+    "kind": "pll",
+    "algorithm": [
+      210.7,
+      531.0,
+      443.5,
+      544.9
+    ],
+    "diagram": [
+      133,
+      533,
+      199,
+      599
+    ]
+  },
+  "pll-Ga": {
+    "page": 24,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      214.6,
+      419.2,
+      228.6
+    ],
+    "diagram": [
+      130,
+      217,
+      196,
+      282
+    ]
+  },
+  "pll-Gb": {
+    "page": 24,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      333.4,
+      424.4,
+      347.3
+    ],
+    "diagram": [
+      130,
+      336,
+      196,
+      401
+    ]
+  },
+  "pll-Gc": {
+    "page": 24,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      474.0,
+      421.8,
+      487.9
+    ],
+    "diagram": [
+      130,
+      476,
+      196,
+      542
+    ]
+  },
+  "pll-Gd": {
+    "page": 24,
+    "kind": "pll",
+    "algorithm": [
+      207.9,
+      592.7,
+      406.1,
+      606.7
+    ],
+    "diagram": [
+      130,
+      595,
+      196,
+      661
+    ]
+  }
+}

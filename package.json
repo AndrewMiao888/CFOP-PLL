@@ -1,0 +1,49 @@
+{
+  "name": "cubeflow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --host=127.0.0.1",
+    "build": "nuxt build",
+    "postinstall": "nuxt prepare",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "test:smoke": "node scripts/smoke.mjs",
+    "test:academy": "node scripts/verify-academy.mjs",
+    "test:diagrams": "node scripts/verify-reference-cases.mjs && node scripts/verify-diagrams.mjs && node scripts/verify-two-look.mjs",
+    "generate:references": "node scripts/generate-reference-cases.mjs",
+    "generate:f2l": "node scripts/generate-f2l.mjs",
+    "test:references": "node scripts/verify-reference-browser.mjs",
+    "test:solver": "node scripts/verify-solver.mjs",
+    "test:solver-browser": "node scripts/verify-solver-browser.mjs",
+    "test:guides": "node scripts/verify-guides.mjs",
+    "test:guides-browser": "node scripts/verify-guides-browser.mjs",
+    "test:reference-layout-browser": "node scripts/verify-reference-layout-browser.mjs",
+    "test:annotations": "node scripts/verify-annotations.mjs",
+    "test:annotations-browser": "node scripts/verify-annotations-browser.mjs",
+    "test:keyhole": "node scripts/verify-keyhole.mjs",
+    "test:refinements-browser": "node scripts/verify-refinements-browser.mjs",
+    "test:method-visuals-browser": "node scripts/verify-method-visuals-browser.mjs",
+    "test:cmll": "node scripts/verify-cmll.mjs",
+    "test:zbll": "node scripts/verify-zbll.mjs",
+    "test:zbll-browser": "node scripts/verify-zbll-browser.mjs",
+    "test:2x2": "node scripts/verify-2x2.mjs",
+    "test:fundamentals": "node scripts/verify-fundamentals.mjs",
+    "generate:keyhole": "node scripts/generate-keyhole.mjs",
+    "generate:2x2": "node scripts/generate-2x2.mjs"
+  },
+  "dependencies": {
+    "@lucide/vue": "^1.51.0",
+    "@vercel/blob": "^2.8.0",
+    "jspdf": "^4.2.1",
+    "nuxt": "^4.5.2",
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "playwright": "^1.63.0",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.1.0"
+  }
+}

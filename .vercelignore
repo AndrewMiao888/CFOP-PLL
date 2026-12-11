@@ -1,0 +1,14 @@
+.git/
+.vercel/
+node_modules/
+.nuxt/
+.output/
+.data/
+output/
+private/
+.screenshots/
+.npm-cache/
+dist/
+.audit.json
+.env*
+*.log

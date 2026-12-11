@@ -1,0 +1,54 @@
+.method-stage-visual{display:flex;align-items:center;gap:14px;margin:19px 0 24px;padding:12px 17px 12px 4px;border:1px solid #dfe8ec;border-radius:14px;background:linear-gradient(125deg,#f4fafb,#fff)}
+.method-stage-visual-cube{flex:0 0 205px;width:205px;margin:-16px 0 -20px}
+.method-stage-visual-cube .case-diagram-shell.diagram-large.diagram-net{width:205px}
+.method-stage-visual-cube .cube-orbit-controls{margin-top:-11px}
+.method-stage-visual-cube .cube-orbit-controls button{width:27px;height:25px}
+.method-stage-visual-cube .cube-orbit-hint{display:none}
+.method-stage-visual-copy{min-width:0;flex:1;padding:10px 0}
+.method-stage-visual-copy .eyebrow{color:#538880;font-size:9px}
+.method-stage-visual-copy p{font-size:13px;line-height:1.6;color:#33465a;margin:7px 0!important}
+.method-stage-visual-copy small{display:block;color:#7b8a95;font-size:10px;line-height:1.5}
+.method-stage-visual-copy a{display:inline-flex;align-items:center;gap:4px;margin-top:10px;color:#5e58aa;text-decoration:none;font-size:11px;font-weight:750}
+.method-stage-visual-copy a:hover{text-decoration:underline}
+.method-alg-section-label{margin:22px 0 7px;color:#7d799b;font-size:10px;font-weight:800;letter-spacing:.1em}
+.method-intuitive-note{border-left:3px solid #90ada9;background:#f3f8f7;border-radius:0 8px 8px 0;padding:10px 13px;margin:15px 0;color:#526d6a;font-size:11px;line-height:1.65}
+.method-alg-row--visual{display:flex;align-items:center;gap:14px}
+.method-alg-diagram{width:105px;flex:0 0 105px;text-align:center}
+.method-alg-diagram .case-diagram-shell.diagram-net{width:106px;margin:-13px auto -14px}
+.method-alg-diagram .case-diagram-shell:not(.diagram-net){width:87px;margin:auto}
+.method-alg-diagram small,.lesson-alg-visual small{display:block;font-size:9px;color:#8c96a5;line-height:1.35}
+.method-alg-copy{flex:1;min-width:0}
+.method-alg-copy .text-button{margin:8px 0 0}
+.method-zbll-choice{margin:8px 0 12px}
+.method-zbll-choice small{display:block;color:#776a9e;font-size:10px;font-weight:750}
+.method-zbll-choice .algorithm-notation{margin:3px 0 0}
+#zz-zbll-cases .method-alg-diagram{width:135px;flex-basis:135px}
+#zz-zbll-cases .method-alg-diagram .case-diagram-shell:not(.diagram-net),.zbll-library-card .case-diagram-shell:not(.diagram-net){width:125px;padding:9px;border:1px solid #dce4ef;border-radius:14px;background:radial-gradient(circle at 50% 40%,#fff 0,#f5f8fb 58%,#e8edf4 100%);box-shadow:inset 0 0 0 1px #ffffff,0 13px 26px #28324a12}
+#zz-zbll-cases .sticker-diagram,.zbll-library-card .sticker-diagram{filter:drop-shadow(0 8px 12px #1d24351f)}
+.zbll-library-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.zbll-library-card{min-width:0;border:1px solid #e2e6ef;border-radius:14px;background:#fff;overflow:hidden}
+.zbll-card-main{display:grid;grid-template-columns:145px minmax(0,1fr) 22px;align-items:center;gap:16px;width:100%;min-height:170px;border:0;background:linear-gradient(125deg,#ffffff,#f8fafc);padding:16px;text-align:left;color:inherit;cursor:pointer}
+.zbll-card-main:hover{background:#fbfaff}
+.zbll-card-main small,.zbll-card-main strong,.zbll-card-main code{display:block}
+.zbll-card-main small{font-size:10px;color:#7c709e;font-weight:750}
+.zbll-card-main strong{margin:5px 0;color:#28344b;font-size:17px}
+.zbll-card-main code{font:11px/1.7 ui-monospace,Consolas,monospace;color:#607088;overflow-wrap:anywhere}
+.method-stage-links{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:16px 0 3px}
+.method-stage-links a,.method-stage-links button{display:inline-flex;align-items:center;gap:6px;border:1px solid #dadfec;border-radius:9px;padding:9px 11px;background:#fff;color:#5b589c;text-decoration:none;font-size:11px;font-weight:700}
+.method-stage-links a:hover,.method-stage-links button:hover{background:#f5f2fc;border-color:#bdb6de}
+.method-case-family{margin-top:17px;border:1px solid #e5e7ef;border-radius:11px;overflow:hidden}
+.method-sheet,.method-case-family{scroll-margin-top:24px}
+.method-case-family summary{cursor:pointer;padding:12px 15px;background:#f6f5fc;color:#554b84;font-size:12px;font-weight:750}
+.method-case-family>div{margin:0 15px}
+.method-case-family>div:last-child{border-bottom:0}
+.method-source-link{display:inline-flex;align-items:center;gap:3px;color:#5e58aa;text-decoration:none;font-weight:750;white-space:nowrap}
+.method-source-link:hover{text-decoration:underline}
+.lesson-alg--visual{justify-content:flex-start;align-items:center;gap:14px}
+.lesson-alg-visual{flex:0 0 105px;width:105px;text-align:center}
+.lesson-alg-visual .case-diagram-shell.diagram-net{width:106px;margin:-13px auto -14px}
+.lesson-alg-copy{flex:1;min-width:0}
+.lesson-alg-copy .lesson-alg-moves{margin-top:10px}
+.lesson-alg-copy .lesson-alg-moves code{flex:1}
+.lesson-content>.method-stage-visual{margin-top:-12px;margin-bottom:27px}
+@media(max-width:650px){.method-stage-visual{align-items:flex-start;gap:4px}.method-stage-visual-cube,.method-stage-visual-cube .case-diagram-shell.diagram-large.diagram-net{flex-basis:140px;width:140px}.method-stage-visual-cube{margin:-5px -6px -8px -8px}.method-stage-visual-copy{padding:10px 0}.method-stage-visual-copy p{font-size:11px}.method-stage-visual-copy small{font-size:9px}.method-alg-diagram,.lesson-alg-visual{flex-basis:84px;width:84px}.method-alg-diagram .case-diagram-shell.diagram-net,.lesson-alg-visual .case-diagram-shell.diagram-net{width:88px}.method-alg-row--visual,.lesson-alg--visual{gap:7px}.lesson-alg--visual{flex-direction:row;align-items:center}.lesson-alg-copy .lesson-alg-moves code{font-size:10px}#zz-zbll-cases .method-alg-diagram{width:96px;flex-basis:96px}#zz-zbll-cases .method-alg-diagram .case-diagram-shell:not(.diagram-net){width:94px}.zbll-library-grid{grid-template-columns:1fr}.zbll-card-main{grid-template-columns:112px minmax(0,1fr);gap:10px}.zbll-card-main>svg{display:none}.zbll-library-card .case-diagram-shell:not(.diagram-net){width:98px}}
+@media(max-width:430px){.method-stage-visual{flex-direction:column;align-items:center;padding:8px 14px 15px}.method-stage-visual-cube,.method-stage-visual-cube .case-diagram-shell.diagram-large.diagram-net{width:185px}.method-stage-visual-copy{padding:0}.method-stage-visual-copy .eyebrow{display:block}.method-alg-diagram,.lesson-alg-visual{flex-basis:76px;width:76px}.method-alg-diagram .case-diagram-shell.diagram-net,.lesson-alg-visual .case-diagram-shell.diagram-net{width:79px}}

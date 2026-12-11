@@ -1,0 +1,992 @@
+{
+  "oll": [
+    {
+      "id": "ortega-oll-1",
+      "group": "2 Corners",
+      "name": "L",
+      "algorithm": "F R' F' R U R U' R'",
+      "source": "https://www.jperm.net/algs/2x2/oll"
+    },
+    {
+      "id": "ortega-oll-2",
+      "group": "2 Corners",
+      "name": "U",
+      "algorithm": "F R U R' U' F'",
+      "source": "https://www.jperm.net/algs/2x2/oll"
+    },
+    {
+      "id": "ortega-oll-3",
+      "group": "2 Corners",
+      "name": "T",
+      "algorithm": "R U R' U' R' F R F'",
+      "source": "https://www.jperm.net/algs/2x2/oll"
+    },
+    {
+      "id": "ortega-oll-4",
+      "group": "0 Corners",
+      "name": "Pi",
+      "algorithm": "R U2 (R2 U' R2 U' R2) U2 R",
+      "source": "https://www.jperm.net/algs/2x2/oll"
+    },
+    {
+      "id": "ortega-oll-5",
+      "group": "0 Corners",
+      "name": "H",
+      "algorithm": "R2 U2 R U2 R2",
+      "source": "https://www.jperm.net/algs/2x2/oll"
+    },
+    {
+      "id": "ortega-oll-6",
+      "group": "1 Corner",
+      "name": "Antisune",
+      "algorithm": "R U2 R' U' R U' R'",
+      "source": "https://www.jperm.net/algs/2x2/oll"
+    },
+    {
+      "id": "ortega-oll-7",
+      "group": "1 Corner",
+      "name": "Sune",
+      "algorithm": "R U R' U R U2 R'",
+      "source": "https://www.jperm.net/algs/2x2/oll"
+    }
+  ],
+  "pbl": [
+    {
+      "id": "ortega-pbl-1",
+      "group": "Solved D",
+      "name": "Adj U",
+      "algorithm": "R U R' U' R' F R2 U' R' U' R U R' F'",
+      "source": "https://www.jperm.net/algs/2x2/pbl"
+    },
+    {
+      "id": "ortega-pbl-2",
+      "group": "Solved D",
+      "name": "Diag U",
+      "algorithm": "F R U' R' U' R U R' F' R U R' U' R' F R F'",
+      "source": "https://www.jperm.net/algs/2x2/pbl"
+    },
+    {
+      "id": "ortega-pbl-3",
+      "group": "Adjacent D",
+      "name": "Adj/Adj",
+      "algorithm": "R2 U' B2 U2 R2 U' R2",
+      "source": "https://www.jperm.net/algs/2x2/pbl"
+    },
+    {
+      "id": "ortega-pbl-4",
+      "group": "Diagonal D",
+      "name": "Adj/Diag",
+      "algorithm": "R U' R F2 R' U R'",
+      "source": "https://www.jperm.net/algs/2x2/pbl"
+    },
+    {
+      "id": "ortega-pbl-5",
+      "group": "Diagonal D",
+      "name": "Diag/Diag",
+      "algorithm": "R2 F2 R2",
+      "source": "https://www.jperm.net/algs/2x2/pbl"
+    }
+  ],
+  "cll": [
+    {
+      "id": "cll-1",
+      "group": "L",
+      "name": "L1",
+      "algorithm": "R' U R' U2 R U' R' U R U' R2",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-2",
+      "group": "L",
+      "name": "L2",
+      "algorithm": "R U2 R2 F2 R U R' F2 R F'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-3",
+      "group": "L",
+      "name": "L3",
+      "algorithm": "R U2 R' F' R U2 R' U R' F2 R",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-4",
+      "group": "L",
+      "name": "L4",
+      "algorithm": "F R' F' R U R U' R'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-5",
+      "group": "L",
+      "name": "L5",
+      "algorithm": "F R U' R' U' R U R' F'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-6",
+      "group": "L",
+      "name": "L6",
+      "algorithm": "R U2 R' R' F R F' R U2 R'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-7",
+      "group": "U",
+      "name": "U1",
+      "algorithm": "R2 F2 R U R' F R2 U2 R' U' R",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-8",
+      "group": "U",
+      "name": "U2",
+      "algorithm": "R U2 R U' R' F R' F2 U' F",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-9",
+      "group": "U",
+      "name": "U3",
+      "algorithm": "R' U R' F R F' R U2 R' U R",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-10",
+      "group": "U",
+      "name": "U4",
+      "algorithm": "F R' F' R U' R U' R' U2 R U' R'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-11",
+      "group": "U",
+      "name": "U5",
+      "algorithm": "R U' R' R' F R F' R U R' U' R U R'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-12",
+      "group": "U",
+      "name": "U6",
+      "algorithm": "F R U R' U' F'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-13",
+      "group": "T",
+      "name": "T1",
+      "algorithm": "R' U R U2 R2 F' R U' R' F2 R2",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-14",
+      "group": "T",
+      "name": "T2",
+      "algorithm": "R' U R U2 R' R' F R F' R",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-15",
+      "group": "T",
+      "name": "T3",
+      "algorithm": "y L' U' L U L F' L' F",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-16",
+      "group": "T",
+      "name": "T4",
+      "algorithm": "F R U R' U' R U' R' U' R U R' F'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-17",
+      "group": "T",
+      "name": "T5",
+      "algorithm": "R U R' U' R' F R F'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-18",
+      "group": "T",
+      "name": "T6",
+      "algorithm": "F U' R U2 R' U' F2 R U R'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-19",
+      "group": "Pi",
+      "name": "P1",
+      "algorithm": "R U' R2 U R2 U R2 U' R",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-20",
+      "group": "Pi",
+      "name": "P2",
+      "algorithm": "R' F2 R F' U2 R U' R' U' F",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-21",
+      "group": "Pi",
+      "name": "P3",
+      "algorithm": "F R2 U' R2 U R2 U R2 F'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-22",
+      "group": "Pi",
+      "name": "P4",
+      "algorithm": "R U2 R' U' R U R' U2 R' F R F'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-23",
+      "group": "Pi",
+      "name": "P5",
+      "algorithm": "R U' R' F R' F R U R' F R",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-24",
+      "group": "Pi",
+      "name": "P6",
+      "algorithm": "R' U' R' F R F' R U' R' U2 R",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-25",
+      "group": "H",
+      "name": "H1",
+      "algorithm": "R2 U2 R' U2 R2",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-26",
+      "group": "H",
+      "name": "H2",
+      "algorithm": "F R2 U' R2 U' R2 U R2 F'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-27",
+      "group": "H",
+      "name": "H3",
+      "algorithm": "R U R' U R U L' U R' U' L",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-28",
+      "group": "H",
+      "name": "H4",
+      "algorithm": "x' U2 R U2 R2 F2 R U2 x",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-29",
+      "group": "Antisune",
+      "name": "AS1",
+      "algorithm": "L' U' L U' L' U2 L",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-30",
+      "group": "Antisune",
+      "name": "AS2",
+      "algorithm": "L' U' L U L F' L' F L' U' L U' L' U2 L",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-31",
+      "group": "Antisune",
+      "name": "AS3",
+      "algorithm": "F' L F L' U2 L' U2 L",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-32",
+      "group": "Antisune",
+      "name": "AS4",
+      "algorithm": "R U2 R' U2 R' F R F'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-33",
+      "group": "Antisune",
+      "name": "AS5",
+      "algorithm": "R' F R F' R U R'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-34",
+      "group": "Antisune",
+      "name": "AS6",
+      "algorithm": "R' U R U' (R2 F R F') R U R' U' R",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-35",
+      "group": "Sune",
+      "name": "S1",
+      "algorithm": "R U R' U R U2 R'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-36",
+      "group": "Sune",
+      "name": "S2",
+      "algorithm": "L' U2 L U2 L F' L' F",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-37",
+      "group": "Sune",
+      "name": "S3",
+      "algorithm": "F R' F' R U2 R U2 R'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-38",
+      "group": "Sune",
+      "name": "S4",
+      "algorithm": "R U R' U' R' F R F' R U R' U R U2 R'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-39",
+      "group": "Sune",
+      "name": "S5",
+      "algorithm": "L F' L' F L' U' L",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-40",
+      "group": "Sune",
+      "name": "S6",
+      "algorithm": "R U R' U R' F R F' R U2 R'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-41",
+      "group": "PLL",
+      "name": "Adjacent",
+      "algorithm": "R U R' U' R' F R2 U' R' U' R U R' F'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    },
+    {
+      "id": "cll-42",
+      "group": "PLL",
+      "name": "Diagonal",
+      "algorithm": "F R U' R' U' R U R' F' R U R' U' R' F R F'",
+      "source": "https://www.jperm.net/algs/2x2/cll"
+    }
+  ],
+  "eg1": [
+    {
+      "id": "eg1-1",
+      "group": "L",
+      "name": "L1",
+      "algorithm": "R U' R' U R U' R2 F' R F",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-2",
+      "group": "L",
+      "name": "L2",
+      "algorithm": "L' U L U' L' U L2 F L' F'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-3",
+      "group": "L",
+      "name": "L3",
+      "algorithm": "L' U' L F L' U' L U F' L F L'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-4",
+      "group": "L",
+      "name": "L4",
+      "algorithm": "R U R' F' R U R' U' F R' F' R",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-5",
+      "group": "L",
+      "name": "L5",
+      "algorithm": "R' U R2 U' R2 U' F R2 U' R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-6",
+      "group": "L",
+      "name": "L6",
+      "algorithm": "R' F R2 U R' F' R U2 R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-7",
+      "group": "U",
+      "name": "U1",
+      "algorithm": "F R U' R' F x F' L' U' L' U x'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-8",
+      "group": "U",
+      "name": "U2",
+      "algorithm": "R U' R2 F R2 U R' U' R U' R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-9",
+      "group": "U",
+      "name": "U3",
+      "algorithm": "L F' L' F L F' L2 U L",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-10",
+      "group": "U",
+      "name": "U4",
+      "algorithm": "F' U2 R U2 R' U2 F",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-11",
+      "group": "U",
+      "name": "U5",
+      "algorithm": "F' U L F2 L' F U2 F",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-12",
+      "group": "U",
+      "name": "U6",
+      "algorithm": "F U' R' F2 R F' U2 F'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-13",
+      "group": "T",
+      "name": "T1",
+      "algorithm": "R2 B2 U' R' U' R U' R' U R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-14",
+      "group": "T",
+      "name": "T2",
+      "algorithm": "L' U L2 F' L' U' L' U2 L",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-15",
+      "group": "T",
+      "name": "T3",
+      "algorithm": "R' F' R2 U R' F' R U R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-16",
+      "group": "T",
+      "name": "T4",
+      "algorithm": "R U R' F R U R' F U' R U' R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-17",
+      "group": "T",
+      "name": "T5",
+      "algorithm": "F L F' L2 U' L U L' U' L",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-18",
+      "group": "T",
+      "name": "T6",
+      "algorithm": "F' R' F R2 U R' U' R U R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-19",
+      "group": "Pi",
+      "name": "P1",
+      "algorithm": "F U' R' F R U' F2 R U R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-20",
+      "group": "Pi",
+      "name": "P2",
+      "algorithm": "R' F R2 U' R2 F R",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-21",
+      "group": "Pi",
+      "name": "P3",
+      "algorithm": "F R' F U' F2 R U R",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-22",
+      "group": "Pi",
+      "name": "P4",
+      "algorithm": "R U' R' U R U' R' F R U' R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-23",
+      "group": "Pi",
+      "name": "P5",
+      "algorithm": "L F' L' F L F' L2 U' L U L' U L",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-24",
+      "group": "Pi",
+      "name": "P6",
+      "algorithm": "R' F R F' R' F R2 U R' U' R U' R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-25",
+      "group": "H",
+      "name": "H1",
+      "algorithm": "R' F R2 U' R' F R U R' F'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-26",
+      "group": "H",
+      "name": "H2",
+      "algorithm": "F' U R U' R2 F2 R U' F",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-27",
+      "group": "H",
+      "name": "H3",
+      "algorithm": "R U R' F' R U R' U' R U R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-28",
+      "group": "H",
+      "name": "H4",
+      "algorithm": "R' F R F' U2 F R U2 R' F",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-29",
+      "group": "Antisune",
+      "name": "AS1",
+      "algorithm": "R' F R2 U R' F' U' R U' R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-30",
+      "group": "Antisune",
+      "name": "AS2",
+      "algorithm": "R U' R' F' U' F2 R U' R'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-31",
+      "group": "Antisune",
+      "name": "AS3",
+      "algorithm": "F L F' L2 U' L U F' L F L'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-32",
+      "group": "Antisune",
+      "name": "AS4",
+      "algorithm": "F' R U R' U' R U R2 F' R",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-33",
+      "group": "Antisune",
+      "name": "AS5",
+      "algorithm": "R U' R2 F R U' R' F R F'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-34",
+      "group": "Antisune",
+      "name": "AS6",
+      "algorithm": "L' U L U' L' U L U L F L' F'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-35",
+      "group": "Sune",
+      "name": "S1",
+      "algorithm": "L F' L2 U' L F U L' U L",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-36",
+      "group": "Sune",
+      "name": "S2",
+      "algorithm": "L' U L F U F2 L' U L",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-37",
+      "group": "Sune",
+      "name": "S3",
+      "algorithm": "F' R' F R2 U R' U' F R' F' R",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-38",
+      "group": "Sune",
+      "name": "S4",
+      "algorithm": "F L' U' L U L' U' L2 F L'",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-39",
+      "group": "Sune",
+      "name": "S5",
+      "algorithm": "L' U L2 F' L' U L F' L' F",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-40",
+      "group": "Sune",
+      "name": "S6",
+      "algorithm": "R U' R' U R U' R' U' R' F' R F",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-41",
+      "group": "Ortega",
+      "name": "Solved",
+      "algorithm": "R' U R' U' R' F R2 U' R' U' R U R' F' R2",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-42",
+      "group": "Ortega",
+      "name": "Adjacent",
+      "algorithm": "R2 U' R2 U2 F2 U' R2",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    },
+    {
+      "id": "eg1-43",
+      "group": "Ortega",
+      "name": "Diagonal",
+      "algorithm": "R U' R' U' R' F2 U' R U R",
+      "source": "https://www.jperm.net/algs/2x2/eg-1"
+    }
+  ],
+  "eg2": [
+    {
+      "id": "eg2-1",
+      "group": "Antisune",
+      "name": "AS 1",
+      "algorithm": "F R2 U R' U2 R U R2 U F'",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-2",
+      "group": "Antisune",
+      "name": "AS 2",
+      "algorithm": "R' U' R U' R' U2 R' F2 R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-3",
+      "group": "Antisune",
+      "name": "AS 3",
+      "algorithm": "U2 R' F R F' R U R B2 R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-4",
+      "group": "Antisune",
+      "name": "AS 4",
+      "algorithm": "U2 F' L F L' U2 L' U2 L' B2 L2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-5",
+      "group": "Antisune",
+      "name": "AS 5",
+      "algorithm": "R' U' R U' R' U' R' F2 R F' R",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-6",
+      "group": "Antisune",
+      "name": "AS 6",
+      "algorithm": "y2 R2 F2 R F R F' R U R'",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-7",
+      "group": "H",
+      "name": "H 1",
+      "algorithm": "R2 F U2 F2 R2 F' R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-8",
+      "group": "H",
+      "name": "H 2",
+      "algorithm": "y R2 B2 U2 R' U2 R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-9",
+      "group": "H",
+      "name": "H 3",
+      "algorithm": "R' U' R U2 R2 F' R U' F R",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-10",
+      "group": "H",
+      "name": "H 4",
+      "algorithm": "y' R U2 B2 R' U R U' B R'",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-11",
+      "group": "L",
+      "name": "L 1",
+      "algorithm": "U L2 B2 L U' L' U L F' L F",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-12",
+      "group": "L",
+      "name": "L 2",
+      "algorithm": "y2 F2 R2 F R U R' U' R' F R",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-13",
+      "group": "L",
+      "name": "L 3",
+      "algorithm": "y2 R2 U' R U2 R' U2 R U' F2 R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-14",
+      "group": "L",
+      "name": "L 4",
+      "algorithm": "y R U2 R2 F R F' R U2 R B2 R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-15",
+      "group": "L",
+      "name": "L 5",
+      "algorithm": "y F R' F' R U R U' R B2 R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-16",
+      "group": "L",
+      "name": "L 6",
+      "algorithm": "y2 F' R U R' U' R' F R' F2 R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-17",
+      "group": "Pi",
+      "name": "Pi 1",
+      "algorithm": "F U' R U2 R U' R' U R' F'",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-18",
+      "group": "Pi",
+      "name": "Pi 2",
+      "algorithm": "R U2 R2 U R' F2 R2 F'",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-19",
+      "group": "Pi",
+      "name": "Pi 3",
+      "algorithm": "U F R2 U' R2 U R2 U R2 F R2 F2 U2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-20",
+      "group": "Pi",
+      "name": "Pi 4",
+      "algorithm": "y2 R' F R F' R U' R' U' R U' R F2 R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-21",
+      "group": "Pi",
+      "name": "Pi 5",
+      "algorithm": "U' R' F' R' F2 R2 U R' U2 R U",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-22",
+      "group": "Pi",
+      "name": "Pi 6",
+      "algorithm": "U R' U2 R U' R2 F2 R F R U'",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-23",
+      "group": "Sune",
+      "name": "S 1",
+      "algorithm": "R2 F2 R U R U' R' F R' F' R2 U R' U' R",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-24",
+      "group": "Sune",
+      "name": "S 2",
+      "algorithm": "R U R' U R U2 R B2 R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-25",
+      "group": "Sune",
+      "name": "S 3",
+      "algorithm": "R U' R' F R' F' R' F2 R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-26",
+      "group": "Sune",
+      "name": "S 4",
+      "algorithm": "F R' F' R U2 R U2 R B2 R2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-27",
+      "group": "Sune",
+      "name": "S 5",
+      "algorithm": "R' U R' F R2 U' F R' F'",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-28",
+      "group": "Sune",
+      "name": "S 6",
+      "algorithm": "R2 B2 R' U' R' F R' F' R",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-29",
+      "group": "T",
+      "name": "T 1",
+      "algorithm": "y R' F' R U R U' R' F' R2 F2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-30",
+      "group": "T",
+      "name": "T 2",
+      "algorithm": "y' F U' R2 U' R' U R2 F'",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-31",
+      "group": "T",
+      "name": "T 3",
+      "algorithm": "R' U R U2 R2 F' R U' R",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-32",
+      "group": "T",
+      "name": "T 4",
+      "algorithm": "R2 F2 R U' F R' F' R U R",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-33",
+      "group": "T",
+      "name": "T 5",
+      "algorithm": "y' R' U2 R U' R' F R' F R F' R",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-34",
+      "group": "T",
+      "name": "T 6",
+      "algorithm": "y R' U2 R' F2 R F2 R",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-35",
+      "group": "U",
+      "name": "U 1",
+      "algorithm": "R2 U2 R U R' U F' R U' R",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-36",
+      "group": "U",
+      "name": "U 2",
+      "algorithm": "y F U R U' R' F R2 F2",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-37",
+      "group": "U",
+      "name": "U 3",
+      "algorithm": "R' F' U' R U2 R' U F R",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-38",
+      "group": "U",
+      "name": "U 4",
+      "algorithm": "R' F' U' F U2 L' U2 R U' L",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-39",
+      "group": "U",
+      "name": "U 5",
+      "algorithm": "y2 R2 B2 R' U R' U' R' F R F'",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-40",
+      "group": "U",
+      "name": "U 6",
+      "algorithm": "y2 R2 F2 R F' R U L F' L' F",
+      "source": "https://speedcubedb.com/a/2x2/EG2"
+    },
+    {
+      "id": "eg2-41",
+      "group": "Top face complete",
+      "name": "Solved top",
+      "algorithm": "x2 F R U' R' U' R U R' F' R U R' U' R' F R F' x2",
+      "source": "https://www.jperm.net/algs/2x2/pbl"
+    },
+    {
+      "id": "eg2-42",
+      "group": "Top face complete",
+      "name": "Adjacent top",
+      "algorithm": "R U' R F2 R' U R'",
+      "source": "https://www.jperm.net/algs/2x2/pbl"
+    },
+    {
+      "id": "eg2-43",
+      "group": "Top face complete",
+      "name": "Diagonal top",
+      "algorithm": "R2 F2 R2",
+      "source": "https://www.jperm.net/algs/2x2/pbl"
+    }
+  ]
+}

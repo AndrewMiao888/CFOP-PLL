@@ -1,0 +1,50 @@
+// Full one-look Roux CMLL set: https://www.ultimatecuber.com/learn/cmll
+// The case groups and algorithms are transcribed from that 42-case reference.
+export type CmllCase = { id: string; family: string; cue: string; moves: string }
+
+export const cmllCases: CmllCase[] = [
+  { id: 'o-adjacent', family: 'O', cue: 'Adjacent', moves: "R U R' F' R U R' U' R' F R2 U' R'" },
+  { id: 'o-diagonal', family: 'O', cue: 'Diagonal', moves: "F R U' R' U' R U R' F' R U R' U' R' F R F'" },
+  { id: 'h-columns', family: 'H', cue: 'Columns', moves: "U R U R' U R U' R' U R U2 R'" },
+  { id: 'h-rows', family: 'H', cue: 'Rows', moves: "F R U R' U' R U R' U' R U R' U' F'" },
+  { id: 'h-column', family: 'H', cue: 'Column', moves: "R' F2 D R2 U R2 D' F2 R" },
+  { id: 'h-row', family: 'H', cue: 'Row', moves: "U2 r U' r2 D' r U' r' D r2 U r'" },
+  { id: 'pi-right-bar', family: 'Pi', cue: 'Right bar', moves: "F R U R' U' R U R' U' F'" },
+  { id: 'pi-down-slash', family: 'Pi', cue: 'Down slash', moves: "U F R' F' R U2 R U' R' U R U2 R'" },
+  { id: 'pi-x', family: 'Pi', cue: 'X', moves: "R' F2 D R2 U' R2 D' F2 R" },
+  { id: 'pi-up-slash', family: 'Pi', cue: 'Up slash', moves: "R U2 R' U' R U R' U2 R' F R F'" },
+  { id: 'pi-columns', family: 'Pi', cue: 'Columns', moves: "U' r U' r2 D' r U r' D r2 U r'" },
+  { id: 'pi-left-bar', family: 'Pi', cue: 'Left bar', moves: "U' R' U' R' F R F' R U' R' U2 R" },
+  { id: 'u-up-slash', family: 'U', cue: 'Up slash', moves: "U2 R2 D R' U2 R D' R' U2 R'" },
+  { id: 'u-down-slash', family: 'U', cue: 'Down slash', moves: "R2 D' R U2 R' D R U2 R" },
+  { id: 'u-bottom-row', family: 'U', cue: 'Bottom row', moves: "R' U' R U' R' U2 R2 U R' U R U2 R'" },
+  { id: 'u-rows', family: 'U', cue: 'Rows', moves: "U' F R2 D R' U R D' R2 U' F'" },
+  { id: 'u-x', family: 'U', cue: 'X', moves: "U2 r U' r' U r' D' r U' r' D r" },
+  { id: 'u-upper-row', family: 'U', cue: 'Upper row', moves: "U' F R U R' U' F'" },
+  { id: 't-left-bar', family: 'T', cue: 'Left bar', moves: "U' R U R' U' R' F R F'" },
+  { id: 't-right-bar', family: 'T', cue: 'Right bar', moves: "U L' U' L U L F' L' F" },
+  { id: 't-rows', family: 'T', cue: 'Rows', moves: "R U2 R' U' R U' R2 U2 R U R' U R" },
+  { id: 't-bottom-row', family: 'T', cue: 'Bottom row', moves: "r' U r U2 R2 F R F' R" },
+  { id: 't-top-row', family: 'T', cue: 'Top row', moves: "r' D' r U r' D r U' r U r'" },
+  { id: 't-columns', family: 'T', cue: 'Columns', moves: "U2 r U' r2 D' r U2 r' D r2 U r'" },
+  { id: 'l-best', family: 'L', cue: 'Best', moves: "U' F' r U r' U' r' F r" },
+  { id: 'l-good', family: 'L', cue: 'Good', moves: "U2 F R' F' R U R U' R'" },
+  { id: 'l-pure', family: 'L', cue: 'Pure', moves: "R U R' U R U' R' U R U' R' U R U2 R'" },
+  { id: 'l-front-commutator', family: 'L', cue: 'Front commutator', moves: "U2 R U2 R D R' U2 R D' R2" },
+  { id: 'l-diagonal', family: 'L', cue: 'Diagonal', moves: "U2 R U2 R2 F R F' R U2 R'" },
+  { id: 'l-back-commutator', family: 'L', cue: 'Back commutator', moves: "U R' U2 R' D' R U2 R' D R2" },
+  { id: 'sune-left-bar', family: 'Sune', cue: 'Left bar', moves: "U R U R' U R U2 R'" },
+  { id: 'sune-x', family: 'Sune', cue: 'X', moves: "U L' U2 L U2 r U' r' F" },
+  { id: 'sune-up-slash', family: 'Sune', cue: 'Up slash', moves: "U F R' F' R U2 R U2 R'" },
+  { id: 'sune-columns', family: 'Sune', cue: 'Columns', moves: "U R U R' U' R' F R F' R U R' U R U2 R'" },
+  { id: 'sune-right-bar', family: 'Sune', cue: 'Right bar', moves: "U' R U R' U R' F R F' R U2 R'" },
+  { id: 'sune-down-slash', family: 'Sune', cue: 'Down slash', moves: "U r U' r' F R' F' R" },
+  { id: 'anti-sune-right-bar', family: 'Anti-Sune', cue: 'Right bar', moves: "U R' U' R U' R' U2 R" },
+  { id: 'anti-sune-columns', family: 'Anti-Sune', cue: 'Columns', moves: "U2 R U R2 F' r F R U' r2 F r" },
+  { id: 'anti-sune-down-slash', family: 'Anti-Sune', cue: 'Down slash', moves: "U' F' L F L' U2 L' U2 L" },
+  { id: 'anti-sune-x', family: 'Anti-Sune', cue: 'X', moves: "U' R U2 R' U2 R' F R F'" },
+  { id: 'anti-sune-up-slash', family: 'Anti-Sune', cue: 'Up slash', moves: "U' R' F R F' r U r'" },
+  { id: 'anti-sune-left-bar', family: 'Anti-Sune', cue: 'Left bar', moves: "U R U2 R' F R' F' R U' R U' R'" }
+]
+
+export const cmllFamilies = ['O', 'H', 'Pi', 'U', 'T', 'L', 'Sune', 'Anti-Sune'] as const

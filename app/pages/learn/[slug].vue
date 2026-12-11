@@ -1,0 +1,17 @@
+<script setup lang="ts">
+import { ArrowLeft, ArrowRight, Check, CheckCircle2, Copy, PlayCircle } from '@lucide/vue'
+import { tutorialSeries } from '~/data/academy'
+definePageMeta({ alias: '/cubeacademy/learn/:slug' })
+const route = useRoute()
+const item = computed(() => tutorialSeries.find(entry => entry.slug === route.params.slug))
+if (!item.value) throw createError({ statusCode: 404, statusMessage: 'Tutorial not found' })
+useSeoMeta({ title: () => `${item.value!.title} — Cube Academy`, description: () => item.value!.description })
+const { progress, toggleCompleted } = useAcademyProgress()
+const copied = ref('')
+const nextItem = computed(() => tutorialSeries[(tutorialSeries.findIndex(entry => entry.slug === item.value!.slug) + 1) % tutorialSeries.length]!)
+const done = computed(() => progress.value.completed.includes(item.value!.slug))
+async function copyMove(move: string) { await navigator.clipboard.writeText(move); copied.value = move; setTimeout(() => { copied.value = '' }, 1600) }
+</script>
+<template>
+  <article v-if="item" class="academy-lesson-page"><header class="academy-lesson-hero" :class="`accent-${item.accent}`"><div class="academy-container"><AcademyLink to="/learn" class="academy-back-link"><ArrowLeft :size="16" /> All tutorials</AcademyLink><div class="academy-lesson-hero-grid"><div><div class="academy-card-meta"><span>{{ item.difficulty }}</span><span>{{ item.videos }} {{ item.videos === 1 ? 'video' : 'videos' }}</span></div><h1>{{ item.title }}</h1><p>{{ item.intro }}</p><button type="button" class="academy-button" :class="done ? 'completed' : 'primary'" @click="toggleCompleted(item.slug)"><CheckCircle2 :size="18" /> {{ done ? 'Series completed' : 'Mark series complete' }}</button></div><CubeArtwork compact :accent="item.accent" /></div></div></header><div class="academy-container academy-lesson-layout"><aside class="academy-lesson-aside"><span class="academy-kicker">In this series</span><a v-for="(section, index) in item.sections" :key="section.title" :href="`#section-${index + 1}`"><span>{{ String(index + 1).padStart(2, '0') }}</span>{{ section.title }}</a><div class="academy-progress-card"><strong>{{ done ? '100%' : '0%' }}</strong><span>Series progress</span><div><i :style="{ width: done ? '100%' : '0%' }" /></div></div></aside><div class="academy-lesson-content"><section class="academy-video-placeholder"><div><PlayCircle :size="50" /><strong>Video lesson</strong><span>Reference player placeholder</span></div><p>The player URL and chapter timing were not recoverable from the supplied reference. The lesson remains usable without it.</p></section><section v-for="(section, index) in item.sections" :id="`section-${index + 1}`" :key="section.title" class="academy-lesson-section"><span class="academy-section-number">{{ String(index + 1).padStart(2, '0') }}</span><div><h2>{{ section.title }}</h2><p>{{ section.body }}</p><div v-if="section.move" class="academy-move"><code>{{ section.move }}</code><button type="button" @click="copyMove(section.move)"><Check v-if="copied === section.move" :size="17" /><Copy v-else :size="17" />{{ copied === section.move ? 'Copied' : 'Copy' }}</button></div></div></section><footer class="academy-next-card"><div><span class="academy-kicker">Up next</span><h2>{{ nextItem.title }}</h2><p>{{ nextItem.description }}</p></div><AcademyLink :to="`/learn/${nextItem.slug}`" class="academy-button primary">Continue <ArrowRight :size="17" /></AcademyLink></footer></div></div></article>
+</template>

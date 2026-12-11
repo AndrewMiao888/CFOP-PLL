@@ -1,0 +1,8354 @@
+[
+  {
+    "id": "keyhole-corner-fl-1",
+    "set": "F2L",
+    "number": null,
+    "name": "FL corner · D keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D R U R' D'",
+    "alternatives": [],
+    "description": "Finish the FL corner while its matching edge stays solved. Use the unsolved FR edge as your working space. Turn D, insert with R U R', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "FFUUUUUUF",
+      "F": "LLL",
+      "R": "DRR",
+      "B": "BRR",
+      "L": "UBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "F"
+        ],
+        "R": [
+          "D",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "L",
+          "L",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "U",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "U"
+        ],
+        "B": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FL",
+      "workingSlot": "FR",
+      "setup": "D R U' R' D'",
+      "insertion": "R U R'",
+      "bottomTurn": "D",
+      "condition": "FR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D R U R' D'",
+          "condition": "FR edge must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fr-1",
+    "set": "F2L",
+    "number": null,
+    "name": "FR edge · D keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D R U R' D'",
+    "alternatives": [],
+    "description": "Finish the FR edge while its matching corner stays solved. Use the unsolved FL corner as your working space. Turn D, insert with R U R', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "FFUUUUUUF",
+      "F": "LLL",
+      "R": "DRR",
+      "B": "BRR",
+      "L": "UBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "F"
+        ],
+        "R": [
+          "D",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "L",
+          "L",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "U",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "U"
+        ],
+        "B": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FR",
+      "workingSlot": "FL",
+      "setup": "D R U' R' D'",
+      "insertion": "R U R'",
+      "bottomTurn": "D",
+      "condition": "FL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D R U R' D'",
+          "condition": "FL corner must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fl-2",
+    "set": "F2L",
+    "number": null,
+    "name": "FL corner · D keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D R U' R' D'",
+    "alternatives": [],
+    "description": "Finish the FL corner while its matching edge stays solved. Use the unsolved FR edge as your working space. Turn D, insert with R U' R', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUULFL",
+      "F": "FRU",
+      "R": "BRR",
+      "B": "BLL",
+      "L": "FFD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "L",
+          "F",
+          "L"
+        ],
+        "R": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "R",
+          "U",
+          "F",
+          "F",
+          "U",
+          "U",
+          "F",
+          "F"
+        ],
+        "D": [
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "F",
+          "D",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "F"
+        ],
+        "B": [
+          "B",
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FL",
+      "workingSlot": "FR",
+      "setup": "D R U R' D'",
+      "insertion": "R U' R'",
+      "bottomTurn": "D",
+      "condition": "FR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D R U' R' D'",
+          "condition": "FR edge must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fr-2",
+    "set": "F2L",
+    "number": null,
+    "name": "FR edge · D keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D R U' R' D'",
+    "alternatives": [],
+    "description": "Finish the FR edge while its matching corner stays solved. Use the unsolved FL corner as your working space. Turn D, insert with R U' R', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUULFL",
+      "F": "FRU",
+      "R": "BRR",
+      "B": "BLL",
+      "L": "FFD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "L",
+          "F",
+          "L"
+        ],
+        "R": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "R",
+          "U",
+          "F",
+          "F",
+          "U",
+          "U",
+          "F",
+          "F"
+        ],
+        "D": [
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "F",
+          "D",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "F"
+        ],
+        "B": [
+          "B",
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FR",
+      "workingSlot": "FL",
+      "setup": "D R U R' D'",
+      "insertion": "R U' R'",
+      "bottomTurn": "D",
+      "condition": "FL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D R U' R' D'",
+          "condition": "FL corner must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fl-3",
+    "set": "F2L",
+    "number": null,
+    "name": "FL corner · D keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D R U2 R' D'",
+    "alternatives": [],
+    "description": "Finish the FL corner while its matching edge stays solved. Use the unsolved FR edge as your working space. Turn D, insert with R U2 R', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "LUUFUUFUF",
+      "F": "UBU",
+      "R": "LRR",
+      "B": "BFD",
+      "L": "FRR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "L",
+          "U",
+          "U",
+          "F",
+          "U",
+          "U",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "F",
+          "F",
+          "U",
+          "L",
+          "F",
+          "F"
+        ],
+        "D": [
+          "B",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "R",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "U"
+        ],
+        "B": [
+          "B",
+          "F",
+          "D",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FL",
+      "workingSlot": "FR",
+      "setup": "D R U2 R' D'",
+      "insertion": "R U2 R'",
+      "bottomTurn": "D",
+      "condition": "FR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D R U2 R' D'",
+          "condition": "FR edge must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fr-3",
+    "set": "F2L",
+    "number": null,
+    "name": "FR edge · D keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D R U2 R' D'",
+    "alternatives": [],
+    "description": "Finish the FR edge while its matching corner stays solved. Use the unsolved FL corner as your working space. Turn D, insert with R U2 R', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "LUUFUUFUF",
+      "F": "UBU",
+      "R": "LRR",
+      "B": "BFD",
+      "L": "FRR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "L",
+          "U",
+          "U",
+          "F",
+          "U",
+          "U",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "F",
+          "F",
+          "U",
+          "L",
+          "F",
+          "F"
+        ],
+        "D": [
+          "B",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "R",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "U"
+        ],
+        "B": [
+          "B",
+          "F",
+          "D",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FR",
+      "workingSlot": "FL",
+      "setup": "D R U2 R' D'",
+      "insertion": "R U2 R'",
+      "bottomTurn": "D",
+      "condition": "FL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D R U2 R' D'",
+          "condition": "FL corner must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-bl-1",
+    "set": "F2L",
+    "number": null,
+    "name": "BL corner · D2 keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 R U R' D2",
+    "alternatives": [],
+    "description": "Finish the BL corner while its matching edge stays solved. Use the unsolved FR edge as your working space. Turn D2, insert with R U R', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "FFUUUUUUL",
+      "F": "LLB",
+      "R": "DRR",
+      "B": "BRR",
+      "L": "UBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "L"
+        ],
+        "R": [
+          "D",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "L",
+          "B",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L",
+          "D",
+          "D"
+        ],
+        "L": [
+          "U",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BL",
+      "workingSlot": "FR",
+      "setup": "D2 R U' R' D2",
+      "insertion": "R U R'",
+      "bottomTurn": "D2",
+      "condition": "FR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D2 R U R' D2",
+          "condition": "FR edge must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fr-4",
+    "set": "F2L",
+    "number": null,
+    "name": "FR edge · D2 keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 R U R' D2",
+    "alternatives": [],
+    "description": "Finish the FR edge while its matching corner stays solved. Use the unsolved BL corner as your working space. Turn D2, insert with R U R', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "FFUUUUUUL",
+      "F": "LLB",
+      "R": "DRR",
+      "B": "BRR",
+      "L": "UBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "L"
+        ],
+        "R": [
+          "D",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "L",
+          "B",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L",
+          "D",
+          "D"
+        ],
+        "L": [
+          "U",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FR",
+      "workingSlot": "BL",
+      "setup": "D2 R U' R' D2",
+      "insertion": "R U R'",
+      "bottomTurn": "D2",
+      "condition": "BL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D2 R U R' D2",
+          "condition": "BL corner must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-bl-2",
+    "set": "F2L",
+    "number": null,
+    "name": "BL corner · D2 keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 R U' R' D2",
+    "alternatives": [],
+    "description": "Finish the BL corner while its matching edge stays solved. Use the unsolved FR edge as your working space. Turn D2, insert with R U' R', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUUBFL",
+      "F": "LRU",
+      "R": "BRR",
+      "B": "BLL",
+      "L": "FFD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "B",
+          "F",
+          "L"
+        ],
+        "R": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "R",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "F",
+          "D",
+          "L",
+          "L",
+          "L",
+          "U",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "F"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BL",
+      "workingSlot": "FR",
+      "setup": "D2 R U R' D2",
+      "insertion": "R U' R'",
+      "bottomTurn": "D2",
+      "condition": "FR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D2 R U' R' D2",
+          "condition": "FR edge must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fr-5",
+    "set": "F2L",
+    "number": null,
+    "name": "FR edge · D2 keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 R U' R' D2",
+    "alternatives": [],
+    "description": "Finish the FR edge while its matching corner stays solved. Use the unsolved BL corner as your working space. Turn D2, insert with R U' R', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUUBFL",
+      "F": "LRU",
+      "R": "BRR",
+      "B": "BLL",
+      "L": "FFD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "B",
+          "F",
+          "L"
+        ],
+        "R": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "R",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "F",
+          "D",
+          "L",
+          "L",
+          "L",
+          "U",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "F"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FR",
+      "workingSlot": "BL",
+      "setup": "D2 R U R' D2",
+      "insertion": "R U' R'",
+      "bottomTurn": "D2",
+      "condition": "BL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D2 R U' R' D2",
+          "condition": "BL corner must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-bl-3",
+    "set": "F2L",
+    "number": null,
+    "name": "BL corner · D2 keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 R U2 R' D2",
+    "alternatives": [],
+    "description": "Finish the BL corner while its matching edge stays solved. Use the unsolved FR edge as your working space. Turn D2, insert with R U2 R', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "BUUFUUFUF",
+      "F": "UBU",
+      "R": "LRR",
+      "B": "BFD",
+      "L": "LRR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "U",
+          "F",
+          "U",
+          "U",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "B",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "R",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "F",
+          "D",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BL",
+      "workingSlot": "FR",
+      "setup": "D2 R U2 R' D2",
+      "insertion": "R U2 R'",
+      "bottomTurn": "D2",
+      "condition": "FR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D2 R U2 R' D2",
+          "condition": "FR edge must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fr-6",
+    "set": "F2L",
+    "number": null,
+    "name": "FR edge · D2 keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 R U2 R' D2",
+    "alternatives": [],
+    "description": "Finish the FR edge while its matching corner stays solved. Use the unsolved BL corner as your working space. Turn D2, insert with R U2 R', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "BUUFUUFUF",
+      "F": "UBU",
+      "R": "LRR",
+      "B": "BFD",
+      "L": "LRR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "U",
+          "F",
+          "U",
+          "U",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "B",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "R",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "F",
+          "D",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FR",
+      "workingSlot": "BL",
+      "setup": "D2 R U2 R' D2",
+      "insertion": "R U2 R'",
+      "bottomTurn": "D2",
+      "condition": "BL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D2 R U2 R' D2",
+          "condition": "BL corner must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-br-1",
+    "set": "F2L",
+    "number": null,
+    "name": "BR corner · D' keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' R U R' D",
+    "alternatives": [],
+    "description": "Finish the BR corner while its matching edge stays solved. Use the unsolved FR edge as your working space. Turn D', insert with R U R', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "FFUUUUUUB",
+      "F": "LLR",
+      "R": "DRR",
+      "B": "BRR",
+      "L": "UBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "B"
+        ],
+        "R": [
+          "D",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "U"
+        ],
+        "F": [
+          "L",
+          "L",
+          "R",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L"
+        ],
+        "L": [
+          "U",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "F",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BR",
+      "workingSlot": "FR",
+      "setup": "D' R U' R' D",
+      "insertion": "R U R'",
+      "bottomTurn": "D'",
+      "condition": "FR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D' R U R' D",
+          "condition": "FR edge must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fr-7",
+    "set": "F2L",
+    "number": null,
+    "name": "FR edge · D' keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' R U R' D",
+    "alternatives": [],
+    "description": "Finish the FR edge while its matching corner stays solved. Use the unsolved BR corner as your working space. Turn D', insert with R U R', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "FFUUUUUUB",
+      "F": "LLR",
+      "R": "DRR",
+      "B": "BRR",
+      "L": "UBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "B"
+        ],
+        "R": [
+          "D",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "U"
+        ],
+        "F": [
+          "L",
+          "L",
+          "R",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L"
+        ],
+        "L": [
+          "U",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "F",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FR",
+      "workingSlot": "BR",
+      "setup": "D' R U' R' D",
+      "insertion": "R U R'",
+      "bottomTurn": "D'",
+      "condition": "BR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D' R U R' D",
+          "condition": "BR corner must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-br-2",
+    "set": "F2L",
+    "number": null,
+    "name": "BR corner · D' keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' R U' R' D",
+    "alternatives": [],
+    "description": "Finish the BR corner while its matching edge stays solved. Use the unsolved FR edge as your working space. Turn D', insert with R U' R', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUURFL",
+      "F": "BRU",
+      "R": "BRR",
+      "B": "BLL",
+      "L": "FFD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "R",
+          "F",
+          "L"
+        ],
+        "R": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R",
+          "R",
+          "R",
+          "F"
+        ],
+        "F": [
+          "B",
+          "R",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R"
+        ],
+        "L": [
+          "F",
+          "F",
+          "D",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BR",
+      "workingSlot": "FR",
+      "setup": "D' R U R' D",
+      "insertion": "R U' R'",
+      "bottomTurn": "D'",
+      "condition": "FR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D' R U' R' D",
+          "condition": "FR edge must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fr-8",
+    "set": "F2L",
+    "number": null,
+    "name": "FR edge · D' keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' R U' R' D",
+    "alternatives": [],
+    "description": "Finish the FR edge while its matching corner stays solved. Use the unsolved BR corner as your working space. Turn D', insert with R U' R', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUURFL",
+      "F": "BRU",
+      "R": "BRR",
+      "B": "BLL",
+      "L": "FFD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "R",
+          "F",
+          "L"
+        ],
+        "R": [
+          "B",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R",
+          "R",
+          "R",
+          "F"
+        ],
+        "F": [
+          "B",
+          "R",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R"
+        ],
+        "L": [
+          "F",
+          "F",
+          "D",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FR",
+      "workingSlot": "BR",
+      "setup": "D' R U R' D",
+      "insertion": "R U' R'",
+      "bottomTurn": "D'",
+      "condition": "BR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D' R U' R' D",
+          "condition": "BR corner must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-br-3",
+    "set": "F2L",
+    "number": null,
+    "name": "BR corner · D' keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' R U2 R' D",
+    "alternatives": [],
+    "description": "Finish the BR corner while its matching edge stays solved. Use the unsolved FR edge as your working space. Turn D', insert with R U2 R', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "RUUFUUFUF",
+      "F": "UBU",
+      "R": "LRR",
+      "B": "BFD",
+      "L": "BRR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "U",
+          "U",
+          "F",
+          "U",
+          "U",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "U"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "B"
+        ],
+        "L": [
+          "B",
+          "R",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "F",
+          "D",
+          "B",
+          "B",
+          "B",
+          "L",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BR",
+      "workingSlot": "FR",
+      "setup": "D' R U2 R' D",
+      "insertion": "R U2 R'",
+      "bottomTurn": "D'",
+      "condition": "FR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D' R U2 R' D",
+          "condition": "FR edge must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fr-9",
+    "set": "F2L",
+    "number": null,
+    "name": "FR edge · D' keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' R U2 R' D",
+    "alternatives": [],
+    "description": "Finish the FR edge while its matching corner stays solved. Use the unsolved BR corner as your working space. Turn D', insert with R U2 R', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "RUUFUUFUF",
+      "F": "UBU",
+      "R": "LRR",
+      "B": "BFD",
+      "L": "BRR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "U",
+          "U",
+          "F",
+          "U",
+          "U",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "U"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "B"
+        ],
+        "L": [
+          "B",
+          "R",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "F",
+          "D",
+          "B",
+          "B",
+          "B",
+          "L",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FR",
+      "workingSlot": "BR",
+      "setup": "D' R U2 R' D",
+      "insertion": "R U2 R'",
+      "bottomTurn": "D'",
+      "condition": "BR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D' R U2 R' D",
+          "condition": "BR corner must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-bl-4",
+    "set": "F2L",
+    "number": null,
+    "name": "BL corner · D keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D L' U L D'",
+    "alternatives": [],
+    "description": "Finish the BL corner while its matching edge stays solved. Use the unsolved FL edge as your working space. Turn D, insert with L' U L, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUURFL",
+      "F": "ULB",
+      "R": "DFF",
+      "B": "RRB",
+      "L": "LLB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "R",
+          "F",
+          "L"
+        ],
+        "R": [
+          "D",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "L",
+          "B",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "B",
+          "F",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BL",
+      "workingSlot": "FL",
+      "setup": "D L' U' L D'",
+      "insertion": "L' U L",
+      "bottomTurn": "D",
+      "condition": "FL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D L' U L D'",
+          "condition": "FL edge must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fl-1",
+    "set": "F2L",
+    "number": null,
+    "name": "FL edge · D keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D L' U L D'",
+    "alternatives": [],
+    "description": "Finish the FL edge while its matching corner stays solved. Use the unsolved BL corner as your working space. Turn D, insert with L' U L, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUURFL",
+      "F": "ULB",
+      "R": "DFF",
+      "B": "RRB",
+      "L": "LLB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "R",
+          "F",
+          "L"
+        ],
+        "R": [
+          "D",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "L",
+          "B",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "B",
+          "F",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FL",
+      "workingSlot": "BL",
+      "setup": "D L' U' L D'",
+      "insertion": "L' U L",
+      "bottomTurn": "D",
+      "condition": "BL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D L' U L D'",
+          "condition": "BL corner must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-bl-5",
+    "set": "F2L",
+    "number": null,
+    "name": "BL corner · D keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D L' U' L D'",
+    "alternatives": [],
+    "description": "Finish the BL corner while its matching edge stays solved. Use the unsolved FL edge as your working space. Turn D, insert with L' U' L, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "UFFUUUBUU",
+      "F": "LRR",
+      "R": "BBU",
+      "B": "LLB",
+      "L": "LLD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "B",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "U",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "R",
+          "R",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L",
+          "F",
+          "U",
+          "L",
+          "L"
+        ],
+        "B": [
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "F"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BL",
+      "workingSlot": "FL",
+      "setup": "D L' U L D'",
+      "insertion": "L' U' L",
+      "bottomTurn": "D",
+      "condition": "FL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D L' U' L D'",
+          "condition": "FL edge must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fl-2",
+    "set": "F2L",
+    "number": null,
+    "name": "FL edge · D keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D L' U' L D'",
+    "alternatives": [],
+    "description": "Finish the FL edge while its matching corner stays solved. Use the unsolved BL corner as your working space. Turn D, insert with L' U' L, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "UFFUUUBUU",
+      "F": "LRR",
+      "R": "BBU",
+      "B": "LLB",
+      "L": "LLD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "B",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "U",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "R",
+          "R",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L",
+          "F",
+          "U",
+          "L",
+          "L"
+        ],
+        "B": [
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "F"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FL",
+      "workingSlot": "BL",
+      "setup": "D L' U L D'",
+      "insertion": "L' U' L",
+      "bottomTurn": "D",
+      "condition": "BL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D L' U' L D'",
+          "condition": "BL corner must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-bl-6",
+    "set": "F2L",
+    "number": null,
+    "name": "BL corner · D keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D L' U2 L D'",
+    "alternatives": [],
+    "description": "Finish the BL corner while its matching edge stays solved. Use the unsolved FL edge as your working space. Turn D, insert with L' U2 L, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "UULUUFFUF",
+      "F": "UBU",
+      "R": "LLB",
+      "B": "DFB",
+      "L": "LLR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "L",
+          "U",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "L",
+          "B",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "B",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "R",
+          "U",
+          "L",
+          "L"
+        ],
+        "B": [
+          "D",
+          "F",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "R"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BL",
+      "workingSlot": "FL",
+      "setup": "D L' U2 L D'",
+      "insertion": "L' U2 L",
+      "bottomTurn": "D",
+      "condition": "FL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D L' U2 L D'",
+          "condition": "FL edge must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fl-3",
+    "set": "F2L",
+    "number": null,
+    "name": "FL edge · D keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D L' U2 L D'",
+    "alternatives": [],
+    "description": "Finish the FL edge while its matching corner stays solved. Use the unsolved BL corner as your working space. Turn D, insert with L' U2 L, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "UULUUFFUF",
+      "F": "UBU",
+      "R": "LLB",
+      "B": "DFB",
+      "L": "LLR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "L",
+          "U",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "L",
+          "B",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "B",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "R",
+          "U",
+          "L",
+          "L"
+        ],
+        "B": [
+          "D",
+          "F",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "R"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FL",
+      "workingSlot": "BL",
+      "setup": "D L' U2 L D'",
+      "insertion": "L' U2 L",
+      "bottomTurn": "D",
+      "condition": "BL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D L' U2 L D'",
+          "condition": "BL corner must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-br-4",
+    "set": "F2L",
+    "number": null,
+    "name": "BR corner · D2 keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 L' U L D2",
+    "alternatives": [],
+    "description": "Finish the BR corner while its matching edge stays solved. Use the unsolved FL edge as your working space. Turn D2, insert with L' U L, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUURFB",
+      "F": "ULR",
+      "R": "DFF",
+      "B": "RRB",
+      "L": "LLB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "R",
+          "F",
+          "B"
+        ],
+        "R": [
+          "D",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "U"
+        ],
+        "F": [
+          "U",
+          "L",
+          "R",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L"
+        ],
+        "L": [
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "B",
+          "F",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BR",
+      "workingSlot": "FL",
+      "setup": "D2 L' U' L D2",
+      "insertion": "L' U L",
+      "bottomTurn": "D2",
+      "condition": "FL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D2 L' U L D2",
+          "condition": "FL edge must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fl-4",
+    "set": "F2L",
+    "number": null,
+    "name": "FL edge · D2 keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 L' U L D2",
+    "alternatives": [],
+    "description": "Finish the FL edge while its matching corner stays solved. Use the unsolved BR corner as your working space. Turn D2, insert with L' U L, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUURFB",
+      "F": "ULR",
+      "R": "DFF",
+      "B": "RRB",
+      "L": "LLB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "R",
+          "F",
+          "B"
+        ],
+        "R": [
+          "D",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "U"
+        ],
+        "F": [
+          "U",
+          "L",
+          "R",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L"
+        ],
+        "L": [
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "B",
+          "F",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FL",
+      "workingSlot": "BR",
+      "setup": "D2 L' U' L D2",
+      "insertion": "L' U L",
+      "bottomTurn": "D2",
+      "condition": "BR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D2 L' U L D2",
+          "condition": "BR corner must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-br-5",
+    "set": "F2L",
+    "number": null,
+    "name": "BR corner · D2 keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 L' U' L D2",
+    "alternatives": [],
+    "description": "Finish the BR corner while its matching edge stays solved. Use the unsolved FL edge as your working space. Turn D2, insert with L' U' L, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "UFFUUURUU",
+      "F": "BRR",
+      "R": "BBU",
+      "B": "LLB",
+      "L": "LLD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "R",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "U",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "F"
+        ],
+        "F": [
+          "B",
+          "R",
+          "R",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R"
+        ],
+        "L": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BR",
+      "workingSlot": "FL",
+      "setup": "D2 L' U L D2",
+      "insertion": "L' U' L",
+      "bottomTurn": "D2",
+      "condition": "FL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D2 L' U' L D2",
+          "condition": "FL edge must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fl-5",
+    "set": "F2L",
+    "number": null,
+    "name": "FL edge · D2 keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 L' U' L D2",
+    "alternatives": [],
+    "description": "Finish the FL edge while its matching corner stays solved. Use the unsolved BR corner as your working space. Turn D2, insert with L' U' L, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "UFFUUURUU",
+      "F": "BRR",
+      "R": "BBU",
+      "B": "LLB",
+      "L": "LLD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "R",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "U",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "F"
+        ],
+        "F": [
+          "B",
+          "R",
+          "R",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R"
+        ],
+        "L": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FL",
+      "workingSlot": "BR",
+      "setup": "D2 L' U L D2",
+      "insertion": "L' U' L",
+      "bottomTurn": "D2",
+      "condition": "BR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D2 L' U' L D2",
+          "condition": "BR corner must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-br-6",
+    "set": "F2L",
+    "number": null,
+    "name": "BR corner · D2 keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 L' U2 L D2",
+    "alternatives": [],
+    "description": "Finish the BR corner while its matching edge stays solved. Use the unsolved FL edge as your working space. Turn D2, insert with L' U2 L, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "UUBUUFFUF",
+      "F": "UBU",
+      "R": "LLR",
+      "B": "DFB",
+      "L": "LLR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "B",
+          "U",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "B"
+        ],
+        "L": [
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "D",
+          "F",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BR",
+      "workingSlot": "FL",
+      "setup": "D2 L' U2 L D2",
+      "insertion": "L' U2 L",
+      "bottomTurn": "D2",
+      "condition": "FL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D2 L' U2 L D2",
+          "condition": "FL edge must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fl-6",
+    "set": "F2L",
+    "number": null,
+    "name": "FL edge · D2 keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 L' U2 L D2",
+    "alternatives": [],
+    "description": "Finish the FL edge while its matching corner stays solved. Use the unsolved BR corner as your working space. Turn D2, insert with L' U2 L, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "UUBUUFFUF",
+      "F": "UBU",
+      "R": "LLR",
+      "B": "DFB",
+      "L": "LLR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "B",
+          "U",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "B"
+        ],
+        "L": [
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "D",
+          "F",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FL",
+      "workingSlot": "BR",
+      "setup": "D2 L' U2 L D2",
+      "insertion": "L' U2 L",
+      "bottomTurn": "D2",
+      "condition": "BR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D2 L' U2 L D2",
+          "condition": "BR corner must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fr-1",
+    "set": "F2L",
+    "number": null,
+    "name": "FR corner · D' keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' L' U L D",
+    "alternatives": [],
+    "description": "Finish the FR corner while its matching edge stays solved. Use the unsolved FL edge as your working space. Turn D', insert with L' U L, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUURFR",
+      "F": "ULF",
+      "R": "DFF",
+      "B": "RRB",
+      "L": "LLB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "R",
+          "F",
+          "R"
+        ],
+        "R": [
+          "D",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "L",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U"
+        ],
+        "D": [
+          "D",
+          "D",
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FR",
+      "workingSlot": "FL",
+      "setup": "D' L' U' L D",
+      "insertion": "L' U L",
+      "bottomTurn": "D'",
+      "condition": "FL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D' L' U L D",
+          "condition": "FL edge must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fl-7",
+    "set": "F2L",
+    "number": null,
+    "name": "FL edge · D' keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' L' U L D",
+    "alternatives": [],
+    "description": "Finish the FL edge while its matching corner stays solved. Use the unsolved FR corner as your working space. Turn D', insert with L' U L, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "UUUUUURFR",
+      "F": "ULF",
+      "R": "DFF",
+      "B": "RRB",
+      "L": "LLB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "R",
+          "F",
+          "R"
+        ],
+        "R": [
+          "D",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "L",
+          "F",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U"
+        ],
+        "D": [
+          "D",
+          "D",
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "R",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FL",
+      "workingSlot": "FR",
+      "setup": "D' L' U' L D",
+      "insertion": "L' U L",
+      "bottomTurn": "D'",
+      "condition": "FR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D' L' U L D",
+          "condition": "FR corner must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fr-2",
+    "set": "F2L",
+    "number": null,
+    "name": "FR corner · D' keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' L' U' L D",
+    "alternatives": [],
+    "description": "Finish the FR corner while its matching edge stays solved. Use the unsolved FL edge as your working space. Turn D', insert with L' U' L, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "UFFUUUFUU",
+      "F": "RRR",
+      "R": "BBU",
+      "B": "LLB",
+      "L": "LLD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "F",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "U",
+          "R",
+          "R",
+          "R",
+          "U",
+          "R",
+          "R"
+        ],
+        "F": [
+          "R",
+          "R",
+          "R",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FR",
+      "workingSlot": "FL",
+      "setup": "D' L' U L D",
+      "insertion": "L' U' L",
+      "bottomTurn": "D'",
+      "condition": "FL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D' L' U' L D",
+          "condition": "FL edge must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fl-8",
+    "set": "F2L",
+    "number": null,
+    "name": "FL edge · D' keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' L' U' L D",
+    "alternatives": [],
+    "description": "Finish the FL edge while its matching corner stays solved. Use the unsolved FR corner as your working space. Turn D', insert with L' U' L, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "UFFUUUFUU",
+      "F": "RRR",
+      "R": "BBU",
+      "B": "LLB",
+      "L": "LLD"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "F",
+          "F",
+          "U",
+          "U",
+          "U",
+          "F",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "U",
+          "R",
+          "R",
+          "R",
+          "U",
+          "R",
+          "R"
+        ],
+        "F": [
+          "R",
+          "R",
+          "R",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "L",
+          "L",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FL",
+      "workingSlot": "FR",
+      "setup": "D' L' U L D",
+      "insertion": "L' U' L",
+      "bottomTurn": "D'",
+      "condition": "FR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D' L' U' L D",
+          "condition": "FR corner must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fr-3",
+    "set": "F2L",
+    "number": null,
+    "name": "FR corner · D' keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' L' U2 L D",
+    "alternatives": [],
+    "description": "Finish the FR corner while its matching edge stays solved. Use the unsolved FL edge as your working space. Turn D', insert with L' U2 L, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "UURUUFFUF",
+      "F": "UBU",
+      "R": "LLF",
+      "B": "DFB",
+      "L": "LLR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "R",
+          "U",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "L",
+          "F",
+          "R",
+          "R",
+          "R",
+          "U",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "R"
+        ],
+        "D": [
+          "D",
+          "D",
+          "B",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "D",
+          "F",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FR",
+      "workingSlot": "FL",
+      "setup": "D' L' U2 L D",
+      "insertion": "L' U2 L",
+      "bottomTurn": "D'",
+      "condition": "FL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D' L' U2 L D",
+          "condition": "FL edge must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-fl-9",
+    "set": "F2L",
+    "number": null,
+    "name": "FL edge · D' keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' L' U2 L D",
+    "alternatives": [],
+    "description": "Finish the FL edge while its matching corner stays solved. Use the unsolved FR corner as your working space. Turn D', insert with L' U2 L, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "UURUUFFUF",
+      "F": "UBU",
+      "R": "LLF",
+      "B": "DFB",
+      "L": "LLR"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "R",
+          "U",
+          "U",
+          "F",
+          "F",
+          "U",
+          "F"
+        ],
+        "R": [
+          "L",
+          "L",
+          "F",
+          "R",
+          "R",
+          "R",
+          "U",
+          "R",
+          "R"
+        ],
+        "F": [
+          "U",
+          "B",
+          "U",
+          "U",
+          "F",
+          "F",
+          "F",
+          "F",
+          "R"
+        ],
+        "D": [
+          "D",
+          "D",
+          "B",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "D",
+          "F",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "FL",
+      "workingSlot": "FR",
+      "setup": "D' L' U2 L D",
+      "insertion": "L' U2 L",
+      "bottomTurn": "D'",
+      "condition": "FR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D' L' U2 L D",
+          "condition": "FR corner must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fr-4",
+    "set": "F2L",
+    "number": null,
+    "name": "FR corner · D keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D R' U R D'",
+    "alternatives": [],
+    "description": "Finish the FR corner while its matching edge stays solved. Use the unsolved BR edge as your working space. Turn D, insert with R' U R, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "RBLUUUUUU",
+      "F": "LLF",
+      "R": "RRF",
+      "B": "URF",
+      "L": "DBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "B",
+          "L",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "F",
+          "B",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U"
+        ],
+        "D": [
+          "D",
+          "D",
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "D",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "R",
+          "F",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FR",
+      "workingSlot": "BR",
+      "setup": "D R' U' R D'",
+      "insertion": "R' U R",
+      "bottomTurn": "D",
+      "condition": "BR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D R' U R D'",
+          "condition": "BR edge must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-br-1",
+    "set": "F2L",
+    "number": null,
+    "name": "BR edge · D keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D R' U R D'",
+    "alternatives": [],
+    "description": "Finish the BR edge while its matching corner stays solved. Use the unsolved FR corner as your working space. Turn D, insert with R' U R, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "RBLUUUUUU",
+      "F": "LLF",
+      "R": "RRF",
+      "B": "URF",
+      "L": "DBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "B",
+          "L",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "F",
+          "B",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U"
+        ],
+        "D": [
+          "D",
+          "D",
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "D",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "R",
+          "F",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BR",
+      "workingSlot": "FR",
+      "setup": "D R' U' R D'",
+      "insertion": "R' U R",
+      "bottomTurn": "D",
+      "condition": "FR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D R' U R D'",
+          "condition": "FR corner must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fr-5",
+    "set": "F2L",
+    "number": null,
+    "name": "FR corner · D keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D R' U' R D'",
+    "alternatives": [],
+    "description": "Finish the FR corner while its matching edge stays solved. Use the unsolved BR edge as your working space. Turn D, insert with R' U' R, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "UUFUUUBBU",
+      "F": "RRF",
+      "R": "RRD",
+      "B": "RLL",
+      "L": "FFU"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "F",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "D",
+          "R",
+          "R",
+          "B",
+          "U",
+          "R",
+          "R"
+        ],
+        "F": [
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "B"
+        ],
+        "D": [
+          "D",
+          "D",
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "F",
+          "U",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "L",
+          "L",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FR",
+      "workingSlot": "BR",
+      "setup": "D R' U R D'",
+      "insertion": "R' U' R",
+      "bottomTurn": "D",
+      "condition": "BR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D R' U' R D'",
+          "condition": "BR edge must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-br-2",
+    "set": "F2L",
+    "number": null,
+    "name": "BR edge · D keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D R' U' R D'",
+    "alternatives": [],
+    "description": "Finish the BR edge while its matching corner stays solved. Use the unsolved FR corner as your working space. Turn D, insert with R' U' R, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "UUFUUUBBU",
+      "F": "RRF",
+      "R": "RRD",
+      "B": "RLL",
+      "L": "FFU"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "F",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "D",
+          "R",
+          "R",
+          "B",
+          "U",
+          "R",
+          "R"
+        ],
+        "F": [
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "B"
+        ],
+        "D": [
+          "D",
+          "D",
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "F",
+          "U",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "L",
+          "L",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BR",
+      "workingSlot": "FR",
+      "setup": "D R' U R D'",
+      "insertion": "R' U' R",
+      "bottomTurn": "D",
+      "condition": "FR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D R' U' R D'",
+          "condition": "FR corner must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fr-6",
+    "set": "F2L",
+    "number": null,
+    "name": "FR corner · D keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D R' U2 R D'",
+    "alternatives": [],
+    "description": "Finish the FR corner while its matching edge stays solved. Use the unsolved BR edge as your working space. Turn D, insert with R' U2 R, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBBUURUU",
+      "F": "DBF",
+      "R": "RRL",
+      "B": "UFU",
+      "L": "RRF"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "B",
+          "U",
+          "U",
+          "R",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "L",
+          "U",
+          "R",
+          "R"
+        ],
+        "F": [
+          "D",
+          "B",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "L"
+        ],
+        "D": [
+          "D",
+          "D",
+          "F",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "R",
+          "R",
+          "F",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FR",
+      "workingSlot": "BR",
+      "setup": "D R' U2 R D'",
+      "insertion": "R' U2 R",
+      "bottomTurn": "D",
+      "condition": "BR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D R' U2 R D'",
+          "condition": "BR edge must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-br-3",
+    "set": "F2L",
+    "number": null,
+    "name": "BR edge · D keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D R' U2 R D'",
+    "alternatives": [],
+    "description": "Finish the BR edge while its matching corner stays solved. Use the unsolved FR corner as your working space. Turn D, insert with R' U2 R, then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBBUURUU",
+      "F": "DBF",
+      "R": "RRL",
+      "B": "UFU",
+      "L": "RRF"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "B",
+          "U",
+          "U",
+          "R",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "L",
+          "U",
+          "R",
+          "R"
+        ],
+        "F": [
+          "D",
+          "B",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "L"
+        ],
+        "D": [
+          "D",
+          "D",
+          "F",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "R",
+          "R",
+          "F",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BR",
+      "workingSlot": "FR",
+      "setup": "D R' U2 R D'",
+      "insertion": "R' U2 R",
+      "bottomTurn": "D",
+      "condition": "FR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D R' U2 R D'",
+          "condition": "FR corner must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fl-4",
+    "set": "F2L",
+    "number": null,
+    "name": "FL corner · D2 keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 R' U R D2",
+    "alternatives": [],
+    "description": "Finish the FL corner while its matching edge stays solved. Use the unsolved BR edge as your working space. Turn D2, insert with R' U R, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "FBLUUUUUU",
+      "F": "LLF",
+      "R": "RRF",
+      "B": "URL",
+      "L": "DBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "F",
+          "B",
+          "L",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "F",
+          "B",
+          "F",
+          "F"
+        ],
+        "D": [
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "D",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "U"
+        ],
+        "B": [
+          "U",
+          "R",
+          "L",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FL",
+      "workingSlot": "BR",
+      "setup": "D2 R' U' R D2",
+      "insertion": "R' U R",
+      "bottomTurn": "D2",
+      "condition": "BR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D2 R' U R D2",
+          "condition": "BR edge must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-br-4",
+    "set": "F2L",
+    "number": null,
+    "name": "BR edge · D2 keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 R' U R D2",
+    "alternatives": [],
+    "description": "Finish the BR edge while its matching corner stays solved. Use the unsolved FL corner as your working space. Turn D2, insert with R' U R, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "FBLUUUUUU",
+      "F": "LLF",
+      "R": "RRF",
+      "B": "URL",
+      "L": "DBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "F",
+          "B",
+          "L",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "F",
+          "B",
+          "F",
+          "F"
+        ],
+        "D": [
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "D",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "U"
+        ],
+        "B": [
+          "U",
+          "R",
+          "L",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BR",
+      "workingSlot": "FL",
+      "setup": "D2 R' U' R D2",
+      "insertion": "R' U R",
+      "bottomTurn": "D2",
+      "condition": "FL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D2 R' U R D2",
+          "condition": "FL corner must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fl-5",
+    "set": "F2L",
+    "number": null,
+    "name": "FL corner · D2 keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 R' U' R D2",
+    "alternatives": [],
+    "description": "Finish the FL corner while its matching edge stays solved. Use the unsolved BR edge as your working space. Turn D2, insert with R' U' R, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "UULUUUBBU",
+      "F": "RRF",
+      "R": "RRD",
+      "B": "FLL",
+      "L": "FFU"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "L",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "D",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F"
+        ],
+        "D": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "F",
+          "U",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "B"
+        ],
+        "B": [
+          "F",
+          "L",
+          "L",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FL",
+      "workingSlot": "BR",
+      "setup": "D2 R' U R D2",
+      "insertion": "R' U' R",
+      "bottomTurn": "D2",
+      "condition": "BR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D2 R' U' R D2",
+          "condition": "BR edge must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-br-5",
+    "set": "F2L",
+    "number": null,
+    "name": "BR edge · D2 keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 R' U' R D2",
+    "alternatives": [],
+    "description": "Finish the BR edge while its matching corner stays solved. Use the unsolved FL corner as your working space. Turn D2, insert with R' U' R, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "UULUUUBBU",
+      "F": "RRF",
+      "R": "RRD",
+      "B": "FLL",
+      "L": "FFU"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "L",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "D",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F"
+        ],
+        "D": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "F",
+          "U",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "B"
+        ],
+        "B": [
+          "F",
+          "L",
+          "L",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BR",
+      "workingSlot": "FL",
+      "setup": "D2 R' U R D2",
+      "insertion": "R' U' R",
+      "bottomTurn": "D2",
+      "condition": "FL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D2 R' U' R D2",
+          "condition": "FL corner must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fl-6",
+    "set": "F2L",
+    "number": null,
+    "name": "FL corner · D2 keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 R' U2 R D2",
+    "alternatives": [],
+    "description": "Finish the FL corner while its matching edge stays solved. Use the unsolved BR edge as your working space. Turn D2, insert with R' U2 R, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBBUUFUU",
+      "F": "DBF",
+      "R": "RRL",
+      "B": "UFU",
+      "L": "RRL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "B",
+          "U",
+          "U",
+          "F",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "D",
+          "B",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F"
+        ],
+        "D": [
+          "F",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "R",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FL",
+      "workingSlot": "BR",
+      "setup": "D2 R' U2 R D2",
+      "insertion": "R' U2 R",
+      "bottomTurn": "D2",
+      "condition": "BR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D2 R' U2 R D2",
+          "condition": "BR edge must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-br-6",
+    "set": "F2L",
+    "number": null,
+    "name": "BR edge · D2 keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 R' U2 R D2",
+    "alternatives": [],
+    "description": "Finish the BR edge while its matching corner stays solved. Use the unsolved FL corner as your working space. Turn D2, insert with R' U2 R, then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBBUUFUU",
+      "F": "DBF",
+      "R": "RRL",
+      "B": "UFU",
+      "L": "RRL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "B",
+          "U",
+          "U",
+          "F",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "D",
+          "B",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F"
+        ],
+        "D": [
+          "F",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "R",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BR",
+      "workingSlot": "FL",
+      "setup": "D2 R' U2 R D2",
+      "insertion": "R' U2 R",
+      "bottomTurn": "D2",
+      "condition": "FL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D2 R' U2 R D2",
+          "condition": "FL corner must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-bl-7",
+    "set": "F2L",
+    "number": null,
+    "name": "BL corner · D' keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' R' U R D",
+    "alternatives": [],
+    "description": "Finish the BL corner while its matching edge stays solved. Use the unsolved BR edge as your working space. Turn D', insert with R' U R, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "LBLUUUUUU",
+      "F": "LLF",
+      "R": "RRF",
+      "B": "URB",
+      "L": "DBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "L",
+          "B",
+          "L",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R",
+          "D",
+          "D"
+        ],
+        "L": [
+          "D",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "R",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BL",
+      "workingSlot": "BR",
+      "setup": "D' R' U' R D",
+      "insertion": "R' U R",
+      "bottomTurn": "D'",
+      "condition": "BR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D' R' U R D",
+          "condition": "BR edge must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-br-7",
+    "set": "F2L",
+    "number": null,
+    "name": "BR edge · D' keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' R' U R D",
+    "alternatives": [],
+    "description": "Finish the BR edge while its matching corner stays solved. Use the unsolved BL corner as your working space. Turn D', insert with R' U R, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "LBLUUUUUU",
+      "F": "LLF",
+      "R": "RRF",
+      "B": "URB",
+      "L": "DBB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "L",
+          "B",
+          "L",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "F",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R",
+          "D",
+          "D"
+        ],
+        "L": [
+          "D",
+          "B",
+          "B",
+          "L",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "R",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "U"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BR",
+      "workingSlot": "BL",
+      "setup": "D' R' U' R D",
+      "insertion": "R' U R",
+      "bottomTurn": "D'",
+      "condition": "BL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D' R' U R D",
+          "condition": "BL corner must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-bl-8",
+    "set": "F2L",
+    "number": null,
+    "name": "BL corner · D' keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' R' U' R D",
+    "alternatives": [],
+    "description": "Finish the BL corner while its matching edge stays solved. Use the unsolved BR edge as your working space. Turn D', insert with R' U' R, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "UUBUUUBBU",
+      "F": "RRF",
+      "R": "RRD",
+      "B": "LLL",
+      "L": "FFU"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "B",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "D",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "F",
+          "U",
+          "L",
+          "L",
+          "L",
+          "U",
+          "L",
+          "L"
+        ],
+        "B": [
+          "L",
+          "L",
+          "L",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BL",
+      "workingSlot": "BR",
+      "setup": "D' R' U R D",
+      "insertion": "R' U' R",
+      "bottomTurn": "D'",
+      "condition": "BR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D' R' U' R D",
+          "condition": "BR edge must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-br-8",
+    "set": "F2L",
+    "number": null,
+    "name": "BR edge · D' keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' R' U' R D",
+    "alternatives": [],
+    "description": "Finish the BR edge while its matching corner stays solved. Use the unsolved BL corner as your working space. Turn D', insert with R' U' R, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "UUBUUUBBU",
+      "F": "RRF",
+      "R": "RRD",
+      "B": "LLL",
+      "L": "FFU"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "U",
+          "U",
+          "B",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "D",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "F",
+          "U",
+          "L",
+          "L",
+          "L",
+          "U",
+          "L",
+          "L"
+        ],
+        "B": [
+          "L",
+          "L",
+          "L",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BR",
+      "workingSlot": "BL",
+      "setup": "D' R' U R D",
+      "insertion": "R' U' R",
+      "bottomTurn": "D'",
+      "condition": "BL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D' R' U' R D",
+          "condition": "BL corner must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-bl-9",
+    "set": "F2L",
+    "number": null,
+    "name": "BL corner · D' keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' R' U2 R D",
+    "alternatives": [],
+    "description": "Finish the BL corner while its matching edge stays solved. Use the unsolved BR edge as your working space. Turn D', insert with R' U2 R, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBBUULUU",
+      "F": "DBF",
+      "R": "RRL",
+      "B": "UFU",
+      "L": "RRB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "B",
+          "U",
+          "U",
+          "L",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "D",
+          "B",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "F",
+          "D",
+          "D"
+        ],
+        "L": [
+          "R",
+          "R",
+          "B",
+          "L",
+          "L",
+          "L",
+          "U",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "L"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BL",
+      "workingSlot": "BR",
+      "setup": "D' R' U2 R D",
+      "insertion": "R' U2 R",
+      "bottomTurn": "D'",
+      "condition": "BR edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D' R' U2 R D",
+          "condition": "BR edge must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-br-9",
+    "set": "F2L",
+    "number": null,
+    "name": "BR edge · D' keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' R' U2 R D",
+    "alternatives": [],
+    "description": "Finish the BR edge while its matching corner stays solved. Use the unsolved BL corner as your working space. Turn D', insert with R' U2 R, then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBBUULUU",
+      "F": "DBF",
+      "R": "RRL",
+      "B": "UFU",
+      "L": "RRB"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "B",
+          "U",
+          "U",
+          "L",
+          "U",
+          "U"
+        ],
+        "R": [
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "L",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "D",
+          "B",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "F",
+          "D",
+          "D"
+        ],
+        "L": [
+          "R",
+          "R",
+          "B",
+          "L",
+          "L",
+          "L",
+          "U",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "U",
+          "B",
+          "B",
+          "B",
+          "B",
+          "L"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BR",
+      "workingSlot": "BL",
+      "setup": "D' R' U2 R D",
+      "insertion": "R' U2 R",
+      "bottomTurn": "D'",
+      "condition": "BL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D' R' U2 R D",
+          "condition": "BL corner must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-br-7",
+    "set": "F2L",
+    "number": null,
+    "name": "BR corner · D keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D L U L' D'",
+    "alternatives": [],
+    "description": "Finish the BR corner while its matching edge stays solved. Use the unsolved BL edge as your working space. Turn D, insert with L U L', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "BUUUUUUBB",
+      "F": "FLL",
+      "R": "UFF",
+      "B": "RRR",
+      "L": "DLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B"
+        ],
+        "R": [
+          "U",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "U"
+        ],
+        "F": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R"
+        ],
+        "L": [
+          "D",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "R",
+          "R",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BR",
+      "workingSlot": "BL",
+      "setup": "D L U' L' D'",
+      "insertion": "L U L'",
+      "bottomTurn": "D",
+      "condition": "BL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D L U L' D'",
+          "condition": "BL edge must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-bl-1",
+    "set": "F2L",
+    "number": null,
+    "name": "BL edge · D keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D L U L' D'",
+    "alternatives": [],
+    "description": "Finish the BL edge while its matching corner stays solved. Use the unsolved BR corner as your working space. Turn D, insert with L U L', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "BUUUUUUBB",
+      "F": "FLL",
+      "R": "UFF",
+      "B": "RRR",
+      "L": "DLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B"
+        ],
+        "R": [
+          "U",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "U"
+        ],
+        "F": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "R"
+        ],
+        "L": [
+          "D",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "R",
+          "R",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BL",
+      "workingSlot": "BR",
+      "setup": "D L U' L' D'",
+      "insertion": "L U L'",
+      "bottomTurn": "D",
+      "condition": "BR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D L U L' D'",
+          "condition": "BR corner must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-br-8",
+    "set": "F2L",
+    "number": null,
+    "name": "BR corner · D keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D L U' L' D'",
+    "alternatives": [],
+    "description": "Finish the BR corner while its matching edge stays solved. Use the unsolved BL edge as your working space. Turn D, insert with L U' L', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "RBRUUUUUU",
+      "F": "FRR",
+      "R": "BBD",
+      "B": "BLU",
+      "L": "FLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "B",
+          "R",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "D",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "B"
+        ],
+        "F": [
+          "F",
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L"
+        ],
+        "L": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "L",
+          "U",
+          "B",
+          "B",
+          "U",
+          "U",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BR",
+      "workingSlot": "BL",
+      "setup": "D L U L' D'",
+      "insertion": "L U' L'",
+      "bottomTurn": "D",
+      "condition": "BL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D L U' L' D'",
+          "condition": "BL edge must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-bl-2",
+    "set": "F2L",
+    "number": null,
+    "name": "BL edge · D keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D L U' L' D'",
+    "alternatives": [],
+    "description": "Finish the BL edge while its matching corner stays solved. Use the unsolved BR corner as your working space. Turn D, insert with L U' L', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "RBRUUUUUU",
+      "F": "FRR",
+      "R": "BBD",
+      "B": "BLU",
+      "L": "FLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "B",
+          "R",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "D",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "B"
+        ],
+        "F": [
+          "F",
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "L"
+        ],
+        "L": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "B",
+          "L",
+          "U",
+          "B",
+          "B",
+          "U",
+          "U",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BL",
+      "workingSlot": "BR",
+      "setup": "D L U L' D'",
+      "insertion": "L U' L'",
+      "bottomTurn": "D",
+      "condition": "BR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D L U' L' D'",
+          "condition": "BR corner must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-br-9",
+    "set": "F2L",
+    "number": null,
+    "name": "BR corner · D keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D L U2 L' D'",
+    "alternatives": [],
+    "description": "Finish the BR corner while its matching edge stays solved. Use the unsolved BL edge as your working space. Turn D, insert with L U2 L', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBUUBUUR",
+      "F": "FBD",
+      "R": "BLL",
+      "B": "UFU",
+      "L": "RLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "U",
+          "U",
+          "B",
+          "U",
+          "U",
+          "R"
+        ],
+        "R": [
+          "B",
+          "L",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "U"
+        ],
+        "F": [
+          "F",
+          "B",
+          "D",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "F"
+        ],
+        "L": [
+          "R",
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "B",
+          "B",
+          "U",
+          "R",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BR",
+      "style": "guide",
+      "view": {
+        "yaw": 145,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "BR",
+      "workingSlot": "BL",
+      "setup": "D L U2 L' D'",
+      "insertion": "L U2 L'",
+      "bottomTurn": "D",
+      "condition": "BL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "BR",
+          "algorithm": "D L U2 L' D'",
+          "condition": "BL edge must be unsolved",
+          "target": "BR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-bl-3",
+    "set": "F2L",
+    "number": null,
+    "name": "BL edge · D keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D L U2 L' D'",
+    "alternatives": [],
+    "description": "Finish the BL edge while its matching corner stays solved. Use the unsolved BR corner as your working space. Turn D, insert with L U2 L', then restore the bottom with D'. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBUUBUUR",
+      "F": "FBD",
+      "R": "BLL",
+      "B": "UFU",
+      "L": "RLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "U",
+          "U",
+          "B",
+          "U",
+          "U",
+          "R"
+        ],
+        "R": [
+          "B",
+          "L",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "U"
+        ],
+        "F": [
+          "F",
+          "B",
+          "D",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "D": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "F"
+        ],
+        "L": [
+          "R",
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "B",
+          "B",
+          "U",
+          "R",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BL",
+      "workingSlot": "BR",
+      "setup": "D L U2 L' D'",
+      "insertion": "L U2 L'",
+      "bottomTurn": "D",
+      "condition": "BR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D L U2 L' D'",
+          "condition": "BR corner must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fr-7",
+    "set": "F2L",
+    "number": null,
+    "name": "FR corner · D2 keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 L U L' D2",
+    "alternatives": [],
+    "description": "Finish the FR corner while its matching edge stays solved. Use the unsolved BL edge as your working space. Turn D2, insert with L U L', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "RUUUUUUBB",
+      "F": "FLL",
+      "R": "UFF",
+      "B": "RRF",
+      "L": "DLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B"
+        ],
+        "R": [
+          "U",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U"
+        ],
+        "D": [
+          "D",
+          "D",
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "D",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "R",
+          "F",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FR",
+      "workingSlot": "BL",
+      "setup": "D2 L U' L' D2",
+      "insertion": "L U L'",
+      "bottomTurn": "D2",
+      "condition": "BL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D2 L U L' D2",
+          "condition": "BL edge must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-bl-4",
+    "set": "F2L",
+    "number": null,
+    "name": "BL edge · D2 keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 L U L' D2",
+    "alternatives": [],
+    "description": "Finish the BL edge while its matching corner stays solved. Use the unsolved FR corner as your working space. Turn D2, insert with L U L', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "RUUUUUUBB",
+      "F": "FLL",
+      "R": "UFF",
+      "B": "RRF",
+      "L": "DLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B"
+        ],
+        "R": [
+          "U",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "B",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U"
+        ],
+        "D": [
+          "D",
+          "D",
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "D",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "R",
+          "F",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BL",
+      "workingSlot": "FR",
+      "setup": "D2 L U' L' D2",
+      "insertion": "L U L'",
+      "bottomTurn": "D2",
+      "condition": "FR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D2 L U L' D2",
+          "condition": "FR corner must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fr-8",
+    "set": "F2L",
+    "number": null,
+    "name": "FR corner · D2 keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 L U' L' D2",
+    "alternatives": [],
+    "description": "Finish the FR corner while its matching edge stays solved. Use the unsolved BL edge as your working space. Turn D2, insert with L U' L', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "RBFUUUUUU",
+      "F": "FRR",
+      "R": "BBD",
+      "B": "RLU",
+      "L": "FLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "B",
+          "F",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "D",
+          "R",
+          "R",
+          "R",
+          "U",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "B"
+        ],
+        "D": [
+          "D",
+          "D",
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "L",
+          "U",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FR",
+      "workingSlot": "BL",
+      "setup": "D2 L U L' D2",
+      "insertion": "L U' L'",
+      "bottomTurn": "D2",
+      "condition": "BL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D2 L U' L' D2",
+          "condition": "BL edge must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-bl-5",
+    "set": "F2L",
+    "number": null,
+    "name": "BL edge · D2 keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 L U' L' D2",
+    "alternatives": [],
+    "description": "Finish the BL edge while its matching corner stays solved. Use the unsolved FR corner as your working space. Turn D2, insert with L U' L', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "RBFUUUUUU",
+      "F": "FRR",
+      "R": "BBD",
+      "B": "RLU",
+      "L": "FLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "B",
+          "F",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "D",
+          "R",
+          "R",
+          "R",
+          "U",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "B"
+        ],
+        "D": [
+          "D",
+          "D",
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "R",
+          "L",
+          "U",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BL",
+      "workingSlot": "FR",
+      "setup": "D2 L U L' D2",
+      "insertion": "L U' L'",
+      "bottomTurn": "D2",
+      "condition": "FR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D2 L U' L' D2",
+          "condition": "FR corner must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fr-9",
+    "set": "F2L",
+    "number": null,
+    "name": "FR corner · D2 keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D2 L U2 L' D2",
+    "alternatives": [],
+    "description": "Finish the FR corner while its matching edge stays solved. Use the unsolved BL edge as your working space. Turn D2, insert with L U2 L', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBUUBUUF",
+      "F": "FBD",
+      "R": "RLL",
+      "B": "UFU",
+      "L": "RLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "U",
+          "U",
+          "B",
+          "U",
+          "U",
+          "F"
+        ],
+        "R": [
+          "R",
+          "L",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "B",
+          "D",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U"
+        ],
+        "D": [
+          "D",
+          "D",
+          "F",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "R",
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FR",
+      "style": "guide",
+      "view": {
+        "yaw": 35,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FR",
+      "workingSlot": "BL",
+      "setup": "D2 L U2 L' D2",
+      "insertion": "L U2 L'",
+      "bottomTurn": "D2",
+      "condition": "BL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FR",
+          "algorithm": "D2 L U2 L' D2",
+          "condition": "BL edge must be unsolved",
+          "target": "FR",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-bl-6",
+    "set": "F2L",
+    "number": null,
+    "name": "BL edge · D2 keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D2 L U2 L' D2",
+    "alternatives": [],
+    "description": "Finish the BL edge while its matching corner stays solved. Use the unsolved FR corner as your working space. Turn D2, insert with L U2 L', then restore the bottom with D2. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBUUBUUF",
+      "F": "FBD",
+      "R": "RLL",
+      "B": "UFU",
+      "L": "RLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "U",
+          "U",
+          "B",
+          "U",
+          "U",
+          "F"
+        ],
+        "R": [
+          "R",
+          "L",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "B",
+          "D",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "U"
+        ],
+        "D": [
+          "D",
+          "D",
+          "F",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "R",
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BL",
+      "workingSlot": "FR",
+      "setup": "D2 L U2 L' D2",
+      "insertion": "L U2 L'",
+      "bottomTurn": "D2",
+      "condition": "FR corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D2 L U2 L' D2",
+          "condition": "FR corner must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fl-7",
+    "set": "F2L",
+    "number": null,
+    "name": "FL corner · D' keyhole 1",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' L U L' D",
+    "alternatives": [],
+    "description": "Finish the FL corner while its matching edge stays solved. Use the unsolved BL edge as your working space. Turn D', insert with L U L', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "FUUUUUUBB",
+      "F": "FLL",
+      "R": "UFF",
+      "B": "RRL",
+      "L": "DLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "F",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B"
+        ],
+        "R": [
+          "U",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "B",
+          "F",
+          "F"
+        ],
+        "D": [
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "D",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "U"
+        ],
+        "B": [
+          "R",
+          "R",
+          "L",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FL",
+      "workingSlot": "BL",
+      "setup": "D' L U' L' D",
+      "insertion": "L U L'",
+      "bottomTurn": "D'",
+      "condition": "BL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D' L U L' D",
+          "condition": "BL edge must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-bl-7",
+    "set": "F2L",
+    "number": null,
+    "name": "BL edge · D' keyhole 1",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' L U L' D",
+    "alternatives": [],
+    "description": "Finish the BL edge while its matching corner stays solved. Use the unsolved FL corner as your working space. Turn D', insert with L U L', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "FUUUUUUBB",
+      "F": "FLL",
+      "R": "UFF",
+      "B": "RRL",
+      "L": "DLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "F",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "B",
+          "B"
+        ],
+        "R": [
+          "U",
+          "F",
+          "F",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "F",
+          "F",
+          "B",
+          "F",
+          "F"
+        ],
+        "D": [
+          "R",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "D",
+          "L",
+          "L",
+          "B",
+          "L",
+          "L",
+          "L",
+          "L",
+          "U"
+        ],
+        "B": [
+          "R",
+          "R",
+          "L",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BL",
+      "workingSlot": "FL",
+      "setup": "D' L U' L' D",
+      "insertion": "L U L'",
+      "bottomTurn": "D'",
+      "condition": "FL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D' L U L' D",
+          "condition": "FL corner must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fl-8",
+    "set": "F2L",
+    "number": null,
+    "name": "FL corner · D' keyhole 2",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' L U' L' D",
+    "alternatives": [],
+    "description": "Finish the FL corner while its matching edge stays solved. Use the unsolved BL edge as your working space. Turn D', insert with L U' L', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "RBLUUUUUU",
+      "F": "FRR",
+      "R": "BBD",
+      "B": "FLU",
+      "L": "FLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "B",
+          "L",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "D",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F"
+        ],
+        "D": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L",
+          "L",
+          "L",
+          "B"
+        ],
+        "B": [
+          "F",
+          "L",
+          "U",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FL",
+      "workingSlot": "BL",
+      "setup": "D' L U L' D",
+      "insertion": "L U' L'",
+      "bottomTurn": "D'",
+      "condition": "BL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D' L U' L' D",
+          "condition": "BL edge must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-bl-8",
+    "set": "F2L",
+    "number": null,
+    "name": "BL edge · D' keyhole 2",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' L U' L' D",
+    "alternatives": [],
+    "description": "Finish the BL edge while its matching corner stays solved. Use the unsolved FL corner as your working space. Turn D', insert with L U' L', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "RBLUUUUUU",
+      "F": "FRR",
+      "R": "BBD",
+      "B": "FLU",
+      "L": "FLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "R",
+          "B",
+          "L",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "R": [
+          "B",
+          "B",
+          "D",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "R",
+          "R",
+          "F",
+          "F",
+          "F",
+          "U",
+          "F",
+          "F"
+        ],
+        "D": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "F",
+          "L",
+          "L",
+          "F",
+          "L",
+          "L",
+          "L",
+          "L",
+          "B"
+        ],
+        "B": [
+          "F",
+          "L",
+          "U",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BL",
+      "workingSlot": "FL",
+      "setup": "D' L U L' D",
+      "insertion": "L U' L'",
+      "bottomTurn": "D'",
+      "condition": "FL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D' L U' L' D",
+          "condition": "FL corner must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-corner-fl-9",
+    "set": "F2L",
+    "number": null,
+    "name": "FL corner · D' keyhole 3",
+    "group": "Keyhole · corner insertion",
+    "algorithm": "D' L U2 L' D",
+    "alternatives": [],
+    "description": "Finish the FL corner while its matching edge stays solved. Use the unsolved BL edge as your working space. Turn D', insert with L U2 L', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBUUBUUL",
+      "F": "FBD",
+      "R": "FLL",
+      "B": "UFU",
+      "L": "RLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "U",
+          "U",
+          "B",
+          "U",
+          "U",
+          "L"
+        ],
+        "R": [
+          "F",
+          "L",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "B",
+          "D",
+          "F",
+          "F",
+          "F",
+          "R",
+          "F",
+          "F"
+        ],
+        "D": [
+          "F",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "R",
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "U"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "FL",
+      "style": "guide",
+      "view": {
+        "yaw": 325,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "corner",
+      "target": "FL",
+      "workingSlot": "BL",
+      "setup": "D' L U2 L' D",
+      "insertion": "L U2 L'",
+      "bottomTurn": "D'",
+      "condition": "BL edge must be unsolved",
+      "solutions": [
+        {
+          "slot": "FL",
+          "algorithm": "D' L U2 L' D",
+          "condition": "BL edge must be unsolved",
+          "target": "FL",
+          "verified": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "keyhole-edge-bl-9",
+    "set": "F2L",
+    "number": null,
+    "name": "BL edge · D' keyhole 3",
+    "group": "Keyhole · edge insertion",
+    "algorithm": "D' L U2 L' D",
+    "alternatives": [],
+    "description": "Finish the BL edge while its matching corner stays solved. Use the unsolved FL corner as your working space. Turn D', insert with L U2 L', then restore the bottom with D. Keep the original front throughout.",
+    "preview": {
+      "U": "BUBUUBUUL",
+      "F": "FBD",
+      "R": "FLL",
+      "B": "UFU",
+      "L": "RLL"
+    },
+    "diagram": {
+      "faces": {
+        "U": [
+          "B",
+          "U",
+          "B",
+          "U",
+          "U",
+          "B",
+          "U",
+          "U",
+          "L"
+        ],
+        "R": [
+          "F",
+          "L",
+          "L",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "F": [
+          "F",
+          "B",
+          "D",
+          "F",
+          "F",
+          "F",
+          "R",
+          "F",
+          "F"
+        ],
+        "D": [
+          "F",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "L": [
+          "R",
+          "L",
+          "L",
+          "R",
+          "L",
+          "L",
+          "L",
+          "L",
+          "U"
+        ],
+        "B": [
+          "U",
+          "F",
+          "U",
+          "B",
+          "B",
+          "U",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "rotation": 0,
+      "arrows": [],
+      "palette": {},
+      "labels": false,
+      "focus": true,
+      "focusPair": "BL",
+      "style": "guide",
+      "view": {
+        "yaw": 215,
+        "pitch": 27
+      }
+    },
+    "keyhole": {
+      "kind": "edge",
+      "target": "BL",
+      "workingSlot": "FL",
+      "setup": "D' L U2 L' D",
+      "insertion": "L U2 L'",
+      "bottomTurn": "D'",
+      "condition": "FL corner must be unsolved",
+      "solutions": [
+        {
+          "slot": "BL",
+          "algorithm": "D' L U2 L' D",
+          "condition": "FL corner must be unsolved",
+          "target": "BL",
+          "verified": true
+        }
+      ]
+    }
+  }
+]
